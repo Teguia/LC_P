@@ -1,0 +1,14 @@
+\begin{table}[!ht]
+\caption{History-level cross-fitted predictive content of record features beyond the complete current held-belief state. Folds are grouped by simulated history; the controls are the complete reduced-state coordinates---all five held shares ($S_t$) plus $(t,N_t)$, determining $\rho_t$---so the controls include every coordinate of the complete reduced state---identifying its coordinates, not absorbing every $Y_t$-measurable conditional mean. A linear-ridge predictive comparison; the boosted current-state learner (IA Table~\ref{tab:boostcheck}) is a robustness check on functional form, not a bound over all $Y_t$-measurable predictors, so part of the increment may still reflect unfitted nonlinear reduced-state structure.}
+\label{tab:quantv2_regression}
+\begin{tabular}{lrrr}
+\toprule
+Target & $R^2$: current state & $R^2$: + records & Increment \\
+\midrule
+12y level & 0.960 & 0.961 & 0.001 \\
+$1{\to}3$ slope & 0.094 & 0.254 & 0.160 \\
+$3{\to}5$ slope & 0.152 & 0.301 & 0.149 \\
+$3{\to}12$ slope & 0.385 & 0.454 & 0.069 \\
+\bottomrule
+\end{tabular}
+\end{table}

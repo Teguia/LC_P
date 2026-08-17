@@ -1,0 +1,97 @@
+\usepackage{geometry}
+\geometry{verbose,tmargin=1in,bmargin=1in,lmargin=0.9in,rmargin=0.9in}
+\usepackage{color}
+\usepackage{amsmath} 
+\usepackage{longtable}
+\emergencystretch=3em
+\usepackage{mathtools}
+\mathtoolsset{showonlyrefs}
+\usepackage{booktabs}
+\usepackage{amsthm}
+\usepackage{amssymb}
+\usepackage{comment}
+\usepackage{setspace}
+\usepackage{float}
+\usepackage{tikz}
+% v49: hypertexnames=false makes hyperref emit numeric, globally unique PDF
+% destinations instead of name-based ones. Name-based anchors collide when a
+% wrapper includes the same content twice (the working paper carries body and
+% appendix; the combined submission concatenates), which surfaces as duplicate
+% destination warnings under newer hyperref releases even where TeX Live 2023
+% is silent. The certified toolchain is pinned in the Dockerfile; this setting
+% makes the source portable rather than relying on that pin.
+\usepackage[colorlinks,hypertexnames=false]{hyperref}
+\hypersetup{urlcolor=blue,linkcolor=blue,citecolor=blue}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{bm}
+\usepackage{pdflscape}
+\usepackage{xpatch}
+\usepackage{xifthen}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage[toc,page]{appendix}
+\usetikzlibrary{arrows}
+\usetikzlibrary{shapes,arrows,positioning} 
+\setlength{\parindent}{3em}
+\setlength{\parskip}{0.5em}
+% --- JF style: double spacing throughout ---
+\doublespacing
+\usepackage{natbib}
+% --- JF template: make only the year part of a citation the hyperlink ---
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd{\NAT@citex}
+  {\@citea\NAT@hyper@{%
+     \NAT@nmfmt{\NAT@nm}%
+     \hyper@natlinkbreak{\NAT@aysep\NAT@spacechar}{\@citeb\@extra@b@citeb}%
+     \NAT@date}}
+  {\@citea\NAT@nmfmt{\NAT@nm}%
+   \NAT@aysep\NAT@spacechar\NAT@hyper@{\NAT@date}}{}{}
+\patchcmd{\NAT@citex}
+  {\@citea\NAT@hyper@{%
+     \NAT@nmfmt{\NAT@nm}%
+     \hyper@natlinkbreak{\NAT@spacechar\NAT@@open\if*#1*\else#1\NAT@spacechar\fi}%
+       {\@citeb\@extra@b@citeb}%
+     \NAT@date}}
+  {\@citea\NAT@nmfmt{\NAT@nm}%
+   \NAT@spacechar\NAT@@open\if*#1*\else#1\NAT@spacechar\fi\NAT@hyper@{\NAT@date}}
+  {}{}
+\makeatother
+% --- official jf.sty: Roman sections, A/B subsections, dotted section numbers,
+%     REFERENCES heading, jf theorem style, appendix equation numbering ---
+\usepackage{jf}
+\renewcommand{\thesubsubsection}{\Alph{subsection}.\arabic{subsubsection}}
+% --- body section numbering in digits: 1, 2, 3, ... (appendices stay A, B, ... via \appendix) ---
+\renewcommand{\thesection}{\arabic{section}}
+\newcounter{aexample}% jf.sty's \appendix renews \theaexample
+
+% --- theorem environments inherit the jf theorem style (amsthm loaded above) ---
+\theoremstyle{jf}
+\newtheorem{assumption}{Assumption}
+\newtheorem{definition}{Definition}
+\newtheorem{lemma}{Lemma}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\newtheorem*{expproposition}{Example Proposition}
+% (removed) \p@subsection override -- it duplicated the section digit in every \ref, rendering 4.4.6 / 5.5.1 for headings that print 4.6 / 5.1
+
+% --- paper macros ---
+\newcommand{\Exp}{\mathbb{E}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\Fil}{\mathcal{F}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\KL}{\mathrm{KL}}
+\newcommand{\Krate}{\mathcal{K}}
+\newcommand{\dd}{\,d}
+\newcommand{\lstar}{\lambda^{\star}}
+\newcommand{\Jset}{\mathcal{J}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\plim}{\operatorname*{plim}}
+
+
+\input{../content/tables/generated_values}

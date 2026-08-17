@@ -1,0 +1,26 @@
+\documentclass[12pt]{article}
+\input{../content/preamble}
+\geometry{tmargin=1.5in,bmargin=1.5in,lmargin=1in,rmargin=1in}
+\onehalfspacing
+\graphicspath{{../content/figures/}}
+\usepackage{xr}
+\externaldocument{jf_submission_xr}
+% Prefix every hyperref destination so the pdfunite-combined file carries no
+% duplicate name-tree entries (v24 review, item 4); plain xr cross-refs are
+% text-only, so nothing links across documents by name.
+\renewcommand*{\HyperDestNameFilter}[1]{IA-#1}
+\title{Internet Appendix for ``Belief Records and the Price of Disaster Fear''}
+\author{Alberto Teguia\thanks{Sauder School of Business, University of British Columbia.}}
+\date{July 2026}
+\newcommand{\AppendixOpener}{\noindent This Internet Appendix collects, in Appendices~\ref{app:kernel} and~\ref{app:prices}, the proofs of the equilibrium kernel, the bridge, and the pricing results, and, in the remaining appendices, the other proofs, the demographic and stationary constructions, the quantitative development, and the discussion sections. Result numbering is continuous with the main article, and cross-references resolve in both directions.}
+\begin{document}
+\maketitle
+\appendix
+\renewcommand{\thetable}{IA.\arabic{table}}\renewcommand{\thefigure}{IA.\arabic{figure}}
+\setcounter{table}{0}\setcounter{figure}{0}
+\input{../content/appendix}
+\clearpage
+\medskip\noindent Works cited in both the main article and this appendix appear in the main article's reference list; the list below contains the appendix-only references.
+\bibliographystyle{jf}
+\bibliography{refs}
+\end{document}

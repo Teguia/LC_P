@@ -1,0 +1,779 @@
+%==============\begingroup\singlespacing====================================================
+\section{Introduction}\label{sec:intro}
+%==================================================================
+
+\noindent Index options price rare disasters, and the disaster distribution they imply is not the one the macroeconomic record measures. Barro's physical disaster sizes, inverted through a frictionless representative-agent kernel, overstate the tail options price on average, yet that risk-neutral tail spikes far above any physical benchmark after a crisis \citep{barro2006,backusChernovMartin2011,bollerslevTodorov2011,andersenFusariTodorov2015}. We show the gap has an exact equilibrium interpretation: the primitive consumption-disaster component extracted from the surface prices a consumption-share-weighted belief aggregate about a fixed physical law---current consumption shares, not generally financial-wealth shares---and inversion recovers that aggregate exactly, not the physical law. But that aggregate alone is not enough to price continuation claims, whose value depends on the law governing belief revision.
+
+\noindent Investors in our complete-market Lucas economy each hold a single model of the disaster rate and revise it \emph{lazily}---held while the record accrued since adoption stays unsurprising under it, abandoned for the best alternative at a surprise \citep{ortoleva2012}. From common priors and common data, heterogeneous only in their revision tolerances, they come to disagree endogenously. Current beliefs thus determine current subjective disaster laws, while survival records determine when those laws change.\footnote{A lazily held belief is not a sufficient statistic for its own revision---the individual-state result of the companion paper \citep{teguiaEBH}, whose equilibrium incidence this paper derives.} In equilibrium the risk-neutral disaster intensity factors exactly,
+\[
+U_t \;=\; U^{\mathrm{RA}}\,\kappa_t,
+\]
+into a representative-agent benchmark $U^{\mathrm{RA}}$---the intensity a correct-belief agent prices off the macro-measured physical law---times a \emph{belief multiplier} $\kappa_t$: a consumption-share-weighted \emph{power} mean, of order the common risk tolerance, of current disaster likelihood ratios \citep{jouiniNapp2007}. Representative-agent inversion of the primitive disaster component therefore recovers a priced belief aggregate, $\lstar\kappa_t$---what the disaster-intensity estimates of the option literature correspond to in equilibrium \citep{baronXiongYe2024,chenJoslinTran2012}---rather than the physical disaster law. Extracting a spot intensity, fitting its transition law as a function of itself, and pricing longer maturities off the fitted law imposes precisely the sufficiency restriction the theorem refutes.
+
+\noindent A disaster reaches beliefs through two linked margins. It shifts consumption weight toward investors who were already fearful, and it can make many surviving records fail at once, so fear can enter in a lump. Calm works through smooth selection and a finite-variation scheduled-revision flow. That flow may be dispersed across dates or concentrated at predictable deadline atoms. Fear can therefore leave gradually or in discrete scheduled steps---and it can enter quickly and leave slowly even though the physical disaster law never moves.
+
+\noindent The reason is the state. The spot tail and the forward curve use different information: the spot tail depends on the current cross-section of held disaster models, while the forward curve also depends on how close those models sit to rejection. We summarize the first by $S_t$ and the second by the record-resolved state $X_t$. Two economies can therefore agree about the current local disaster law and disagree about its future, because revision timing turns on the survival records and tolerances that $\Psi_t$ carries and $S_t$ does not (Figure~\ref{fig:flow}, Internet Appendix). Under CRRA the split is exact. \emph{First}, the fear factor $U_t$, the multiplier $\kappa_t$, the short rate, and the risk-neutral size shape are functionals of $S_t$ alone. \emph{Second}, the price--dividend ratio, the level of the disaster premium, and the term structure of the tail are functionals of the complete state $X_t=(\Psi_t,\rho_t)$---re-selection destinations read the public posterior. Economies with the same current local disaster forecasts and the same primitive spot law can therefore have different \emph{forward tails} (Figure~\ref{fig:fwdslope}).\footnote{Valuation and premium objects may carry the same omitted state, though strict separation of any particular payoff requires a payoff-specific condition---the scoped constructions of Appendix~B.} The primitive spot tail prices \emph{current fear}; in the binary calm regime the primitive forward curve reveals its effective \emph{surrender schedule}.
+
+
+
+\noindent This separates the paper from a wide class of benchmarks. Call a model \emph{belief-sufficient} if its maintained pricing state $Z_t$ is a current belief state sufficient for its own transition law, however generated. Every price is measurable with respect to such a model's complete state $Z_t$, so its own-state residual is identically zero---as is ours against $X_t$. A $Y_t$-residual can arise in either model unless $Y_t$ spans the relevant $Z_t$-functions; that is where the record can matter.\footnote{The class includes latent intensities \citep{wachter2013,gabaix2012,seoWachter2019}, Bayesian and filtered posteriors \citep{collinDufresneJohannesLochstoer2016,dewBeckerGiglioMolavi2025,vanBinsbergenHuaPeetersWachter2025}, heterogeneous cross-sections \citep{chenJoslinTran2012}, and diagnostic distortions \citep{dArienzo2020}. It is wider than Bayesian, containing every \emph{divisible} updating rule in the sense of \citet{cripps2018}; testing is not divisible. The residual relative to the current local-law state $Y_t=(S_t,\rho_t)$ vanishes exactly when $Y_t$ spans the relevant $Z_t$-functions, and the extended benchmark tour is Internet Appendix~\ref{app:clock}.}
+
+\noindent The crash and calm margins carry signs, under conditions stated where the results are proved (Sections~\ref{sec:setup} and~\ref{sec:beliefdyn}): dispersion alone depresses the priced tail relative to the representative-agent benchmark, a disaster raises it, and a disaster inverts the disaster-tail curve, which then unwinds on a schedule timed by the surviving record distribution and its remaining validation deadlines. How much this matters is a quantitative question. Across the $480$ truth-containing generated states, the mean absolute calm-conditional log reset effect on the primitive forward fear factor at twelve years is \qvMeanTwelve{} under the wide high-revision tolerance specification, with an unconditional median of zero. It falls to \qvTolConvTenMean{}--\qvTolConvTwelveMean{} under conventional tolerance ranges, so the distribution of model-revision horizons, not the mechanism's existence, is the load-bearing quantitative primitive. Two economies whose populations share the current local disaster laws and public posterior, but not their survival records, price the forward differently---the record-resolved cross-section, not any measure-zero individual, moves the price. The slope prediction (Theorem~\ref{prop:fwdterm}) is untested and untargeted---new to the data and to the calibration alike.
+
+\noindent Two caveats are in order. First, the calibration is illustrative rather than estimated: absent data on disagreement about the option-relevant disaster intensity, the \emph{stress block's} belief menu is pinned to a few stylized option-tail targets---the quantitative baseline's belief block is specified in Section~\ref{sec:mainbaseline}---and we make no out-of-sample claims.\footnote{Turnover enters the turnover-augmented economy of Section~\ref{sec:calibration} as a perpetual-youth \emph{share-replacement reduced form}---a primitive consumption-share replacement rule, not a decentralized overlapping-generations equilibrium (Assumption~\ref{ass:olg}); the model dispersion of entering cohorts adds an exogenous source of disagreement to the endogenous one of the homogeneous-start baseline.} Second, we use CRRA preferences because they keep the factorization and the spot/forward separation exact; the cost is the familiar safe-rate problem of power utility, and an income effect strong enough that the \emph{unlevered} consumption claim would rise at typical disasters---which is why the traded index here is the levered claim standard in this literature (Proposition~\ref{prop:levered}). Still, the model is falsifiable: wherever it pins a sign, the opposite cyclicality in the data rejects it.
+
+\noindent\emph{Where this sits.} Four comparisons locate the contribution. Rare-disaster asset pricing moves the priced tail by varying the disaster process itself \citep{wachter2013,gabaix2012,seoWachter2019}; here the physical law is fixed and the priced tail moves through a lazily revising cross-section alone. Papers that price a given cross-section of disaster beliefs \citep{chenJoslinTran2012,buraschiJiltsov2006} take that cross-section as given; we endogenize its revision. The closest rare-disaster-learning benchmark is \citet{wachterZhu2025}: Bayesian learning makes the full posterior the Markov pricing state, so two markets sharing it share their forward surfaces. Hierarchical crash learning and broad nonlinear filtering retain the same complete-state logic \citep{vanBinsbergenHuaPeetersWachter2025,dewBeckerGiglioMolavi2025}; ours needs the since-adoption record in addition to the current local-law state. And the hypothesis-testing rule itself is \citet{ortoleva2012}'s, studied as a decision rule in the companion paper \citep{teguiaEBH}; this paper derives its equilibrium price and inversion implications. Section~\ref{sec:literature} places the paper against the wider literature.
+
+\noindent Section~\ref{sec:example} establishes the result in a two-economy example. Sections~\ref{sec:setup} and~\ref{sec:beliefdyn} derive its two ingredients---what the spot tail recovers, and why the recovered aggregate does not determine its own evolution---and Section~\ref{sec:prices} combines them in the full equilibrium. Section~\ref{sec:calibration} illustrates the mechanism at magnitudes disciplined by the option-tail literature, and Section~\ref{sec:literature} places it in the literature. Proofs are in Appendices~A--B and the Internet Appendix.
+
+\section{The main result in a two-economy example}\label{sec:example}
+%==================================================================
+
+\noindent This section constructs the main result in miniature: in two dates and one formula, a pair of economies with identical current pricing states for the spot tail and different continuation states---the difference in a coordinate the reduced current local-law state $Y_t=(S_t,\rho_t)$ omits.
+
+\smallskip\noindent\emph{The priced object.} Disasters arrive at the Poisson rate $\lstar=3\%$ per year with sizes $J\sim F_J$; investors have CRRA utility with $\alpha=3.5$ and entertain two rival models of the arrival rate, a complacent $\lambda_{lo}=1\%$ and a fearful $\lambda_{hi}=6\%$---the physical and preference blocks of Internet Appendix Table~\ref{tab:params}. Three objects must be kept apart. The \emph{instantaneous} priced arrival factors exactly (Proposition~\ref{prop:fear}) into a fixed risk-aversion markup $\Exp_f[e^{\alpha J}]=2.82$---common to every comparison below, so we drop it---times a belief multiplier. The \emph{forward} multiplier at horizon $s$ is that object expected forward. And a \emph{traded} window claim, one dollar at the first disaster inside a window, adds survival, discounting, and state evolution on top, integrating the forward multiplier over the window.\footnote{This is the $\kappa_5$-versus-tranche distinction below: the table reports the primitive left-endpoint forward multiplier, the calm-conditional comparison isolates the scheduled-revision channel, and a controlled first-arrival tranche---not an ordinary calendar spread without further transformation---is the closest traded implementation. The year-five-to-six tranche integrates the forward multiplier over its window, so it differs from the left-endpoint $\kappa_5$ only through the within-window drift.} When a share $s$ of current consumption holds the fearful model, the multiplier is the intensity-channel form of Internet Appendix Corollary~\ref{cor:intensity},
+\begin{equation}\label{eq:exkappa}
+\kappa\;=\;\Bigl[\,s\,\bigl(\lambda_{hi}/\lstar\bigr)^{1/\alpha}+(1-s)\,\bigl(\lambda_{lo}/\lstar\bigr)^{1/\alpha}\Bigr]^{\alpha},
+\end{equation}
+the consumption-share-weighted \emph{power} mean of the held rates, not their average. With a quarter of consumption fearful, $\kappa_0=0.573$: the market prices the tail at 57 cents per benchmark dollar.
+
+\smallskip\noindent\emph{Two updaters.} Hand the data to a Bayesian with the section's public prior---$0.55$ fearful, $0.45$ complacent, the fearful model the unique prior mode. Each calm year multiplies her posterior odds on the fearful model by $e^{-0.05}$; five quiet years carry her predictive rate from $3.75\%$ to $3.44\%$. Her belief \emph{glides}---and her posterior is a sufficient statistic for her own future: tell me her belief today and I price every claim at every horizon.
+
+The lazy investor of Definition~\ref{def:rule} does not glide. She \emph{holds} the fearful model and tracks the record since adoption: the quiet spell $\Delta$, whose surprise under her own model---essentially $e^{-\lambda_{hi}\Delta}$---drains deterministically, crossing her tolerance $\varepsilon=0.650$ at the \emph{deadline} set by the exact two-sided criterion \eqref{eq:deadlineDef},
+\begin{equation}\label{eq:exdeadline}
+\Delta^{\star}\;=\;11.9\ \text{years},
+\end{equation}
+deterministic and finite by Internet Appendix Proposition~\ref{prop:lawofmotion}.\footnote{The zero-count term alone, $\log(1/\varepsilon)/\lambda_{hi}$, would give $7.2$ years. That approximation is useful as intuition for the inverse-intensity scaling of deadlines---more fearful models are abandoned sooner---but it is not the operative deadline, which the two-sided criterion sets at $11.9$.} At the deadline she abandons the model and re-anchors at the posterior mode---\emph{complacent} once the quiet spell exceeds $\log(11/9)/0.05=4.0$ years, as at her $11.9$-year deadline (Internet Appendix Lemma~\ref{lem:commonpost}).
+
+\smallskip\noindent\emph{Where the pricing weight goes.} In calm the fearful investor is long insurance that never pays, and her consumption share falls to the complacent: the fearful share obeys the replicator of Internet Appendix Proposition~\ref{prop:selection},
+\begin{equation}\label{eq:exreplicator}
+d\log\frac{s_t}{1-s_t}\;=\;-\frac{\lambda_{hi}-\lambda_{lo}}{\alpha}\,dt\;=\;-1.43\%\ \text{per year},
+\end{equation}
+so five quiet years carry $s$ from $0.250$ to $0.237$ and the multiplier from $0.573$ to $0.558$---a smooth cent-and-a-half decline. At a disaster the insurance pays: consumption shares are reweighted by each model's likelihood ratio, $s\mapsto s\,(\lambda_{hi}/\lstar)^{1/\alpha}/G$, jumping the fearful share from $0.250$ to $0.357$. The channel is smooth in calm, proportional at crashes---consumption shares never lurch on a schedule---and a functional of the current cross-section alone. Any benchmark whose state carries the date-$t$ cross-section has the \emph{same} share dynamics: selection acts on realized likelihoods, not on the updating rule---the engine the benchmark shares, not the one that separates.
+
+\smallskip\noindent\emph{Up by surprise, down on schedule.} At a crash the two engines fire together---evaluated at one common pre-crash state, five quiet years in ($s=0.237$, $\kappa=0.558$): the reweight lifts the multiplier from $0.558$ to $0.684$ through the share reweight alone, while that one disaster against the five quiet years flips the public mode, and every \emph{complacent} holder whose updated record leaves the typical set re-anchors \emph{upward} at once, triggered fearful holders re-adopting with only the clock reset---through the pricing weights and through model revision, the former continuously reweighted and the latter capable of moving in lumps.
+
+\smallskip\noindent\emph{Two matched economies, one cross-section.} Now build two tester economies identical today---a quarter of consumption fearful in each, both pricing the spot tail at $\kappa_0=0.573$---differing only in what the cross-section cannot see: the records. In \emph{Aged} the fearful cohort adopted about seven years earlier, so its deadline falls in year five. In \emph{Fresh} the cohort adopted at date~0 with a blank record, and its deadline lies beyond the horizon. Compare the calm-conditional point-forward multiplier at year five. The controlled years-five-to-six first-arrival tranche integrates this object over the window and also carries survival, discounting, and within-window state evolution.\footnote{Aged's seven quiet years are an \emph{off-support initial coordinate}: the inherited record predates the comparison window, whose public posterior starts at date~0 with prior odds $11/9$, so the record enters the private test clocks only. Its deadline is $\Delta^{\star}-a\approx5.0$, and the public odds there, $(11/9)e^{-0.25}=0.95$, make the mode complacent. The claim is the first-arrival component of a deep out-of-the-money put calendar spread.}
+\begin{center}
+\begin{tabular}{lccc}
+\hline
+ & spot $\kappa_0$ & year-five point-forward $\kappa_5$ (calm) & forward\,/\,spot \\
+\hline
+Aged  & $0.573$ & $0.333$ & $\mathbf{0.58}$ \\
+Fresh & $0.573$ & $0.558$ & $\mathbf{0.97}$ \\
+\hline
+\end{tabular}
+\end{center}
+Against the Fresh counterfactual, the shared selection over the full five years accounts for $1.5$ cents and the deadline for the $22.4$-cent gap between the rows: selection is the channel the two economies share while both run it; what separates the rows is beliefs re-anchoring, and nothing else. 
+
+\begin{expproposition}
+In the two-date binary economy, let Aged and Fresh share the cross-section $s_0$ and differ only in the fearful cohort's adoption date. Then \textup{(i)} the spot tails coincide, $\kappa_0=\kappa_0'$; \textup{(ii)} the calm-conditional forward tails differ, $\kappa_5=\lambda_{lo}/\lstar<\kappa_5'$; and \textup{(iii)} in any economy whose date-$0$ pricing state is the date-$0$ cross-section---the Bayesian of this section included---the two forwards coincide.
+\end{expproposition}
+\noindent(Proof in Internet Appendix~\ref{app:setup}.) Item (iii) covers the Bayesian outright---her posterior \emph{is} her state---and the wedge is not a consumption-share-selection effect in disguise: that selection channel is common to the class, so conditioning on the spot state nets it out.
+
+
+
+\medskip\noindent The example assumes what the model must deliver: deterministic calm deadlines, a common re-selection destination, the split surviving a continuum of tolerances, general records, disasters, and turnover, and the current held-model cross-section not recovering the record distribution that governs revision. The next two sections derive the ingredients separately---Section~\ref{sec:setup} what any current cross-section prices, Section~\ref{sec:beliefdyn} why that cross-section does not determine its own evolution---and Section~\ref{sec:prices} combines them in Theorem~\ref{prop:fwdterm}, whose Remark~\ref{rem:fwdsignature} conditions on the spot surface to expose the residual in data. Every number is the calibration of Internet Appendix Table~\ref{tab:params}.
+
+\section{The economy, and what the spot tail recovers}\label{sec:setup}
+%==================================================================
+
+\noindent We build the economy on one modeling choice: investors agree about everything except the
+law of disasters. The setting is a continuum-of-agents Lucas tree whose dividend carries Brownian risk
+and rare downward jumps drawn from a continuous size distribution. Investors share the
+diffusion---which the continuous record pins down on any interval---and dispute the disaster
+\emph{law}. In the baseline they dispute its arrival rate $\lambda$, the size law held common; disagreement
+over the size index $\theta$ is an extension. We carry the joint law $\phi=(\lambda,\theta)$ as the general object and state every result in the \emph{intensity channel} (every \emph{held} model carries the correct size law, $f_{\theta(\phi)}=f$; the family $\{F_\theta\}$ itself remains nondegenerate and available for the size-disagreement extension) unless the size extension is flagged. Every quantitative result is intensity-channel; size disagreement is what makes the pricing state infinite-dimensional on the ambient full-support class (Proposition~\ref{prop:Sdynamics}; reachable cross-sections can be atomic, and their insufficiency results are the record-based ones) and is otherwise developed in the Internet Appendix. The
+object to track is the cross-section of held $\phi$ and how it moves. Why the disaster law, and not the diffusion, is the admissible thing to disagree about---the diffusion and the
+realized jumps are pinned down by the consumption path itself, whereas the intensity and the size law are
+learned only from the rare disasters as they accrue---is established in Internet Appendix~\ref{app:setup}.
+
+\subsection{The aggregate endowment}\label{sec:dgp}
+
+Fix a filtered probability space $(\Omega,\Fil,(\Fil_t)_{t\ge0},\Prob)$ satisfying the
+usual conditions, with $\Prob$ the physical law. On it live a standard Brownian motion
+$W$, a Poisson process $N$ of intensity $\lstar$ independent of $W$, and an i.i.d.\
+sequence of disaster sizes $\{J_k\}_{k\ge1}$ independent of $(W,N)$. Write $\{T_k\}_{k\ge1}$ for the jump times of $N$; the disasters form a marked Poisson process with jump random measure $\mu(dt,dx)=\sum_{k\ge1}\delta_{(T_k,J_k)}(dt,dx)$ on $[0,\infty)\times\Jset$ \citep{bremaud1981}.
+
+\begin{assumption}[Primitives of the endowment]\label{ass:dgp}
+The drift $\mu_0\in\R$, the diffusion coefficient $\sigma>0$, and the disaster intensity $\lstar>0$ are constants of the fixed physical law, and the size support $\Jset=[\underline J,\overline J]\subset(0,\infty)$ is a known compact interval on which the disaster-size law $F_J$ has a continuous, strictly positive density $f$. Aggregate consumption (the Lucas-tree dividend) $C_t>0$ solves
+\begin{equation}\label{eq:dgp}
+\frac{dC_t}{C_{t-}}=\mu_0\dd t+\sigma\dd W_t-\int_{\Jset}\bigl(1-e^{-x}\bigr)\,\mu(dt,dx),
+\qquad C_0>0,
+\end{equation}
+so between disasters $C$ is geometric Brownian and at $T_k$ it falls to $C_{T_k-}e^{-J_k}$. The filtration $(\Fil_t)$ is the $\Prob$-augmentation of the natural filtration of $C$.
+\end{assumption}
+
+\noindent Investors dispute exactly one object: the disaster intensity. The drift is \emph{assumed} common knowledge and the diffusion coefficient is recovered from continuous quadratic variation, while $\lstar$ is known to the modeler alone.\footnote{In the main text's intensity channel the size law $F_J$ is common knowledge too, and joins the disputed objects only in the Internet Appendix's size channel. The log form of \eqref{eq:dgp} is \eqref{eq:logdgp} in Internet Appendix~\ref{app:setup}.}
+
+
+
+\noindent Assumption~\ref{ass:dgp} draws the informational line. Under $\Prob$ the disaster measure has compensator $\nu(dt,dx)=\lstar\,dt\,F_J(dx)$; the diffusion is common knowledge---the continuous record pins it down on any interval in the high-frequency limit (Internet Appendix~\ref{app:setup})---while the disaster \emph{arrival rate}---how often---is learned only from the rare disasters as they accrue, and is what investors dispute; how large is common in the main text, the disputed-size extension being the Internet Appendix's size channel.
+
+\subsection{The disputed object and the belief rule}\label{sec:family}
+
+An investor holds one dogmatic model of the disaster process: a pair $\phi=(\lambda,\theta)\in\Phi:=\Lambda\times\Theta$---an arrival intensity and a size index, both disputed, tested \emph{jointly} against the since-adoption record, with the full public history entering only through the re-selection posterior. In the main text the size component is \emph{common}---every held model draws its marks from the physical law $F_J$, so the size dimension is undisputed---while the arrival intensity is disputed on the finite menu $\Lambda$ and $\lstar$ is known to no one; the disputed size index $\theta$, its family, and its regularity are the Internet Appendix's size channel (Assumption~\ref{ass:family}, Appendix~\ref{app:setup}). The rule is the dynamic hypothesis test of \citet{ortoleva2012}; the dynamics it generates are derived in Section~\ref{sec:beliefdyn}.
+
+\begin{definition}[Public posterior over models]\label{def:posterior}
+All objects are adapted to the public filtration $(\Fil_t)$. The \emph{public posterior} $\rho_t$ is the Bayesian update of a common prior $\rho_0$ over the menu $\Phi$ by the likelihood of the \emph{entire} record on $[0,t]$, common across investors and $\Fil_t$-measurable; the formula is \eqref{eq:secondorder} in Internet Appendix~\ref{app:setup}.\footnote{On the finite menu with the common size law this is the probability vector $\rho_t(\lambda)\propto\rho_0(\lambda)\,e^{-\lambda t}\lambda^{N_t}$, the size factor cancelling in the normalization. The public disaster history is recovered from the path by Lemma~\ref{lem:ident}(ii), which rests only on Assumption~\ref{ass:dgp} and is independent of the rule, so the forward reference is non-circular. Write $\mathfrak m(\rho):=\min_{\preceq}\arg\max_{\phi}\rho(\phi)$ for the mode under a fixed lexicographic order on $\Phi$, independent of the incumbent; on the finite menu the argmax is nonempty and finite, so $\mathfrak m$ is well defined and deterministic. Every reported computation has a strict mode, so the convention never binds numerically; the replication package implements exactly this selector and ships a fatal heterogeneous-incumbent tie test.}
+\end{definition}
+
+\begin{definition}[Surprise of a record]\label{def:surprise}
+An investor who adopted her model at $a_t$ tests it \emph{only} on the record $\mathcal R_t$ accrued since---its count and realized sizes. The \emph{surprise} $\bar\varepsilon(\mathcal R;\phi,\Delta)$ is the ordered predictive $p$-value of that record under the held model's own law: the predictive mass of records at least as deviant.
+\end{definition}
+
+\noindent Off the finitely many lattice ties, \eqref{eq:depth} is the inclusive deviance tail $Q_{\phi,\Delta}(D\ge D(\mathcal R))$; ties are ranked by the right-age germ, so one primitive definition covers both cases and no separate tie convention is needed. Internet Appendix~\ref{app:setup} records the ordered $p$-value construction, the c\`adl\`ag age convention under which $\bar\varepsilon$ is right-continuous, the resulting acceptance region, and the continuous-mark case in which the deviance mixes atoms with a continuum and the $p$-value form is primary; \citet{teguiaEBH} develops the primitive itself.
+
+\begin{definition}[Hypothesis-testing revision]\label{def:rule}
+Investor $i$ has a permanent tolerance $\varepsilon^i\in(0,1)$ and a piecewise-constant held model $\phi_i(t)$, adopted at $a^i$ and held until her record turns surprising: the revision time is the first passage
+\begin{equation}\label{eq:revtimeMain}
+\tau^{\mathrm{rev}}_i=\inf\bigl\{t>a^i:\ \bar\varepsilon(\mathcal R^i_t;\phi_i,\tau^i_t)\le\varepsilon^i\bigr\},
+\end{equation}
+at which she adopts $\mathfrak m(\rho_t)$, the tie-broken mode of the public posterior, and resets the record and the clock.
+\end{definition}
+
+\noindent In words: each investor tests only the data observed since adopting her current model, and keeps that model while the record remains sufficiently likely under it. When the ordered predictive $p$-value falls to her tolerance she adopts the mode of the public posterior and starts a fresh record. Internet Appendix~\ref{app:setup} specifies the predictive law, the deviance, the Poisson-lattice ordering, the tie rule, and the first-passage convention.
+
+\noindent Three features of the rule matter for what follows. Rejection is a \emph{first passage}: by right-continuity the first age at which the surprise falls to the tolerance is attained, so the revision time is well defined without any minimum-attainment claim.\footnote{On a zero-count record $\bar\varepsilon$ is also non-increasing in the age; on a positive-count record it need not be, since a fixed count comes into better alignment with the model as the window grows. Right-continuity alone closes the gap. Internet Appendix Lemma~\ref{lem:tieconv} shows the blank-record deadline is the same under the inclusive and c\`adl\`ag conventions.} The test looks only backward to adoption, while re-selection looks at the whole public history: the record is what is \emph{on trial}, the posterior is what the investor \emph{turns to} when the incumbent fails. And re-adopting the incumbent is permitted---it resets the clock and moves no belief, so the belief-moving event is the switch $\phi_i'\neq\phi_i$, not the rejection itself.
+
+\noindent Because the tolerance is held \emph{fixed}, even a correct-on-average model is rejected and re-adopted without end (Lemma~\ref{lem:recurrence}): revision is recurrent, not terminal. The second-order posterior, updated on the full record and never reset, nonetheless concentrates the re-selected mode at the pseudo-true $\phi^\star$ \citep{berk1966}, so recurrent rejection and a consolidating destination coexist---the trigger frequentist, the re-selection Bayesian; Internet Appendix~\ref{app:setup} places the rule in the sequential-testing and learning literatures. The since-adoption window gives a held model a fresh sample on which to fail, and the surviving record---not the current belief---organizes the dynamics of Section~\ref{sec:beliefdyn}.
+
+\subsection{The population, and a homogeneous start}\label{sec:population}
+
+\noindent A continuum of investors, indexed by $i\in[0,1]$, watch the same path \eqref{eq:dgp} and
+share everything in it but one thing. They share the undisputed primitives of
+Assumption~\ref{ass:dgp}---the drift $\mu_0$, the diffusion $\sigma$, the support $\Jset$---the size law, and the menu $\Lambda$, but not the physical arrival rate $\lstar$, which is known to the modeler and is precisely what they learn and may dispute. The one thing that distinguishes them
+is a \emph{tolerance for surprise}.
+
+\begin{assumption}[One-dimensional heterogeneity; homogeneous start]\label{ass:tolerance}
+Each investor $i$ has a surprise tolerance $\varepsilon^i\in(0,1)$, distributed across the continuum according to a primitive non-random law $G$ that is continuous and strictly increasing. At $t=0$ all investors share a common prior $\rho_0$ on the menu $\Phi=\Lambda\times\{\theta_0\}$, a strictly positive probability vector on the intensity menu, and all hold the common model $\phi_0=\mathfrak m(\rho_0)$.
+\end{assumption}
+
+\noindent Tolerance is the single permanent type, and it acts only on beliefs: held-belief heterogeneity is generated solely by tolerance-dependent revision timing.\footnote{The allocation side may carry investor-specific Pareto weights $\zeta_i$, which shift consumption shares and the share-weighted flows without touching any belief trajectory. Because $G$ is a continuum law, $\varepsilon^i$ is investor $i$'s coordinate under $G$ rather than an independent draw. The continuous-menu prior---product form on $\Lambda\times\Theta$, full support, continuously differentiable log-density---is the Internet Appendix's (Appendix~\ref{app:setup}), where the size channel lives.}
+
+
+\noindent The environment and the disputable object are now fixed: a Lucas disaster economy in which investors share the diffusion and the occurrence of disasters but hold rival, identifiable laws for the disaster \emph{intensity}---the main-text menu is $\Phi=\Lambda\times\{\theta_0\}$ (Assumption~\ref{ass:tolerance}); the joint notation $\phi=(\lambda,\theta)$ covers the size-disagreement extension of Appendix~\ref{app:setup}---, revised only when the rare-event record makes the held law surprising. We now ask what such a cross-section prices, deferring to Section~\ref{sec:beliefdyn} how otherwise-identical investors---differing only in tolerance---come to hold it and how it moves. The object to track is the \emph{risk-neutral disaster compensator}---the finite jump measure priced into options, the empirical ``investor fears'' of \citet{bollerslevTodorov2011}; its normalized mark density is fixed at $f^{\mathbb Q}$ in the intensity channel---beliefs move only its mass $U_t$---while size disagreement moves the shape too. Preferences are common CRRA and disaster risk is spanned, as in the
+heterogeneous-belief disaster economy of \citet{chenJoslinTran2012}; the departure is that the beliefs
+are lazy-Ortoleva held models, not Bayesian, and the dispersion is endogenous (Section~\ref{sec:beliefdyn}).
+
+\subsection{The market and the pricing kernel}\label{sec:sdf}
+
+Each investor prices under her current held model $\phi_i(t-)$ (Definition~\ref{def:rule}); her belief is a change of measure from the truth with density $M^i_t$, the point-process likelihood ratio of \citet[Ch.~VI]{bremaud1981} (Definition~\ref{def:density}).\footnote{Between revisions the held model is fixed and the disaster process is marked Poisson with intensity $\lambda_i$ and size law $F_{\theta_i}$; globally the subjective law is a marked point process with predictable compensator $\lambda_i(t-)\,F_{\theta_i(t-)}(dx)\,dt$ \citep{bremaud1981}. Because the intensity is bounded and the per-disaster ratio is continuous and strictly positive on the compact $\Jset\times\Phi$, $M^i$ is a strictly positive $(\Fil_t,\Prob)$-martingale with $\Exp[M^i_t]=1$ (Appendix~\ref{app:kernel}). $M^i$ is built from the \emph{realized} held-model process---the density that makes $M^i$ a $\Prob$-martingale and feeds the Negishi construction of Internet Appendix~\ref{app:olg}.}
+
+\begin{assumption}[Market and preferences]\label{ass:market}
+A continuum of investors $i\in[0,1]$ have common CRRA utility $u(c)=c^{1-\alpha}/(1-\alpha)$, $\alpha>0$, and common discount rate $\delta>0$.\footnote{The log case $\alpha=1$ is the continuous extension $u(c)=\log c$. The levered-claim and crash-condition results use $\alpha>1$ (Proposition~\ref{prop:levered}); the log case carries the exact traded witness (Proposition~\ref{prop:logcollision}) and the short-maturity put expansion (Proposition~\ref{prop:putexpansion}).} Markets are complete: investors trade a riskless bond, the Lucas tree, and a complete set of disaster-contingent claims spanning the jump risk, so there is a unique common state-price density $\xi_t$ \citep{coxHuang1989}. Budget (Negishi) multipliers $\zeta_i>0$ satisfy $\int_0^1\zeta_i^{-1/\alpha}\,di\in(0,\infty)$, and are fixed once, independently of the economy's realization: the same weights in any two economies compared below.
+\end{assumption}
+
+\noindent The weights fix only which cross-section enters the kernel at a date, and the structural results hold for \emph{arbitrary fixed} admissible weights: no single allocation is the baseline everywhere. Section~\ref{sec:example} and the binary illustrations use the symmetric equal-Pareto-weight selection $\zeta_i\equiv1$; the quantitative baseline uses the equal-initial-tree-wealth Negishi solution; every two-state comparison holds its weights fixed under the normalization named for that exercise.\footnote{Equal weights are a normalization in consumption-share space and do \emph{not} impose equal initial financial wealth: for general CRRA, equal initial wealth typically requires type-dependent multipliers, which coincide with common multipliers under log utility (Remark~\ref{rem:alloc}). Every fixed selection is supported by one primitive date-zero Lucas-tree ownership distribution, common to all histories that economy generates and hence to every reachable-history comparison (Internet Appendix Lemma~\ref{lem:ownership}); off-support reset exercises hold that ownership and its multipliers fixed as interventions and are not claimed to be distinct equilibrium histories generated from date zero. The magnitude's weight sensitivity is reported with the robustness battery of Section~\ref{sec:numbers}.}
+
+\noindent The pricing weights here are \emph{stochastic} consumption shares, so the share process is part of the state: the consumption-share-weighted cross-section $S_t$ of held models, the consumption-share-weighted distribution whose emergence from otherwise-identical investors and law of motion are derived in Section~\ref{sec:beliefdyn}.\footnote{This is the complete-market, heterogeneous-belief Lucas economy of \citet{basak2005,jouiniNapp2007} and, with disasters, \citet{chenJoslinTran2012}, with one difference of substance: \citet{jouiniNapp2007} aggregate exogenous diffusion beliefs into a consensus with an aggregation-bias discount; here the aggregation is over models held under a testing rule, so what is new is not stochastic weights but the record state---excluded from the spot compensator conditional on current beliefs, entering continuation prices through scheduled deadlines and disaster triggers.}
+
+
+\begin{proposition}[Equilibrium kernel]\label{prop:kernel}
+Under Assumptions~\ref{ass:dgp}--\ref{ass:market} and the maintained integrability and transversality conditions, a competitive equilibrium (Definition~\ref{def:eqm}) exists and is unique for the fixed Pareto weights and their supporting date-zero wealth distribution. Its state-price density is
+\begin{equation}\label{eq:sdf}
+\xi_t=e^{-\delta t}\,C_t^{-\alpha}\,\Xi_t^{\alpha},
+\qquad \Xi_t:=\int_0^1\zeta_i^{-1/\alpha}\bigl(M^i_t\bigr)^{1/\alpha}\,di\ \in(0,\infty),
+\end{equation}
+and equilibrium consumption shares are
+\begin{equation}\label{eq:shares}
+s^i_t:=\frac{c^i_t}{C_t}=\frac{\zeta_i^{-1/\alpha}(M^i_t)^{1/\alpha}}{\Xi_t},
+\qquad \int_0^1 s^i_t\,di=1 .
+\end{equation}
+\end{proposition}
+
+\noindent The kernel does not average beliefs the way intuition suggests. Its belief factor is the multiplier-weighted $\tfrac1\alpha$-power mean $\Xi_t^{\alpha}$ of the investors' densities, \emph{not} the share-weighted arithmetic mean $\langle M\rangle_t:=\int_0^1 s^i_t M^i_t\,di$. The two generically differ, and the gap between them is what prices disagreement: under equal Pareto weights equality requires a degenerate likelihood-ratio cross-section, while heterogeneous weights admit additional knife-edge proportionality cases.\footnote{The maintained conditions are that lifetime utilities and present-value budgets are finite \emph{type by type}---maintained separately, since the transversality condition \eqref{eq:transversality} delivers aggregate and hence almost-every-type finiteness, not every type's (Appendix~\ref{app:prices})---and $\delta>\sup_S\mu_V(S)$, with $\mu_V(S)$ the equilibrium value-growth rate defined there. Under the symmetric allocation the two means coincide, up to a price-irrelevant constant, only when the cross-section is degenerate; with heterogeneous Pareto weights, weight-proportional multipliers $M^i_t\propto\zeta_i$ also give coincidence. Under that allocation $\zeta_i\equiv\zeta$ cancels from \eqref{eq:shares} and rescales \eqref{eq:sdf} by a constant, so $s^i_t=(M^i_t)^{1/\alpha}/\!\int_0^1(M^j_t)^{1/\alpha}dj$.}
+
+\noindent\emph{Rule-aware resale equilibrium.} The valuation primitive is that each investor's lifetime law
+is the one her own rule generates. Her held model $\phi_i(t-)$ supplies the compensator over the next
+instant; concatenating those local kernels along her realized revision times yields the single
+predictable-compensator law $\Prob^{i}$ of Definition~\ref{def:density}. Because $\Prob^{i}$ is one
+countably additive measure, her conditional preferences satisfy the tower property, her problem is
+dynamically consistent, and the martingale method applies without qualification. This is the
+continuous-time counterpart of \emph{resale} rather than buy-and-hold valuation
+\citep{nagelXu2022}: today's investor evaluates future states under the local model her rule will deliver at those states, rather than freezing today's model through maturity, and market clearing then aggregates these rule-induced lifetime laws into the common state-price density. It is also \emph{not} the
+intrapersonal-equilibrium concept used for genuinely time-inconsistent preferences, which pairs a
+subgame-perfect game among temporal selves with market clearing
+\citep{bjorkKhapkoMurgoci2017,luttmerMariotti2003}; no such game arises here, because one law governs
+all horizons. What the rule delivers is a heterogeneous-belief \emph{complete-market} economy with the disagreement generated endogenously by surviving records rather than assumed; the speculative-premium tradition of \citet{harrisonKreps1978} instead requires incomplete markets (short-sale constraints), a friction the mechanism here does not use.
+
+\medskip\noindent A local representation nevertheless holds, and it is worth separating from the
+equilibrium itself. On each inter-revision interval the realized path satisfies the Euler equation of
+the currently held model treated as frozen (Lemma~\ref{lem:naive}), so realized state-price-density
+\emph{increments} can be written interval by interval without reference to future revisions. That
+intervalwise condition is the local analogue of anticipated utility \citep{kreps1998,cogleySargent2008},
+which imposes the frozen model on the \emph{lifetime} objective; we do not. The distinction is not
+cosmetic: rule awareness is irrelevant for realized increments between revisions and central for
+continuation values, which is precisely the paper's subject. What the frozen conditions alone do not
+pin is the consumption \emph{level} at each re-solve, and at logarithmic utility not even that gap
+opens---the knife edge at which frozen, sequential, and rule-aware valuation coincide.
+
+
+\noindent The kernel splits into an endowment term $e^{-\delta t}C_t^{-\alpha}$---the
+representative-agent kernel of the true Lucas economy---times a belief factor $\Xi_t^{\alpha}$ that
+the lazy beliefs contribute. The level $\Xi_t$ is a \emph{fixed-weight} (Negishi) power mean of the densities $M^i_t$; it moves not
+because the weights move but because the densities do, which is what makes the priced belief object
+time-varying even though every primitive is fixed. The state-dependent consumption shares $s^i_t$ are the
+marginal pricing weights of its \emph{local dynamics}---they govern the disaster jump ratio and the calm
+drift, not the level. Three statistics
+must be kept distinct: the head-count mean held model $\int\!\phi_i\,m_t$, the consumption-share-weighted
+mean $\int\!\phi_i s^i_t\,di$, and the priced power mean $\Xi_t^{\alpha}$; the kernel prices the
+last, and the first two are descriptive shadows. The proof (Appendix~\ref{app:kernel}) is the
+complete-market construction: the individual static optimum (martingale method,
+\citealp{coxHuang1989}), market clearing, and strict concavity for uniqueness.
+
+\subsection{The disaster-fear factor}\label{sec:fear}
+
+Markets are complete, so there is a unique equivalent martingale measure $\mathbb{Q}$, with density
+process $Z_t=\xi_t\exp(\int_0^t r_s\,ds)/\xi_0$ ($r$ the equilibrium short rate). Since the bank
+account is continuous, $Z$ and $\xi$ share the same jump ratio, and the risk-neutral disaster law
+is fixed by that jump ratio alone---the diffusive change of measure does not touch the size law.
+
+\begin{definition}[Risk-neutral disaster law]\label{def:fear}
+At a disaster of size $x$ occurring at $t$, let
+\begin{equation}\label{eq:gtilt}
+g_{t-}(x):=\frac{\Xi_t}{\Xi_{t-}}\bigg|_{J=x}
+=\int_0^1 s^i_{t-}\Bigl(\tfrac{\lambda_i(t-)f_{\theta_i(t-)}(x)}{\lstar f(x)}\Bigr)^{1/\alpha}di,
+\end{equation}
+the share-weighted aggregator of the held models' disaster likelihood ratios. The \emph{risk-neutral disaster compensator} is
+\begin{equation}\label{eq:rncomp}
+\nu^{\mathbb Q}(dt,dx)=\lstar\,e^{\alpha x}\,g_{t-}(x)^{\alpha}\,dt\,F_J(dx),
+\end{equation}
+so the risk-neutral size density, intensity, and tail are\footnote{Timing convention. Three aggregator states are kept distinct at an event: the \emph{predictable event tilt} $g_{t-}(x)$, built from the pre-jump cross-section and the only object the compensator uses; the \emph{reweight-only} aggregator $\widetilde g^{\,x}_t$; and the \emph{final} post-relocation aggregator $g^{x}_t$, which governs continuation. Every aggregate entering a jump compensator does so through its predictable $t-$ version, while $S_t$, $g_t$, $U_t$ without qualification denote the current post-jump state; the unadorned $g_t$ appears only between events. Under this convention \eqref{eq:fearlaw}--\eqref{eq:bridge} hold at every $t$.}
+\begin{equation}\label{eq:fearlaw}
+f^{\mathbb Q}_t(x)=\frac{e^{\alpha x}g_{t}(x)^{\alpha}f(x)}{\Exp_f[e^{\alpha J}g_t(J)^{\alpha}]},
+\qquad
+\lambda^{\mathbb Q}_t=\lstar\,\Exp_f\!\bigl[e^{\alpha J}g_t(J)^{\alpha}\bigr],
+\qquad
+\bar U_t(x):=\int_x^{\overline J}f^{\mathbb Q}_t(y)\,dy,
+\end{equation}
+writing $\Exp_f[h]:=\int_{\Jset}h(y)f(y)\,dy$ for expectation under the physical size law.
+\end{definition}
+
+\begin{definition}[Fear factor and belief multiplier]\label{def:kappa}
+The \emph{disaster-fear factor} is the risk-neutral disaster intensity $U_t:=\lambda^{\mathbb Q}_t$; the \emph{frictionless benchmark} $U^{\mathrm{RA}}:=\lstar\,\Exp_f[e^{\alpha J}]$ is its correct-belief value, at $g_t\equiv1$; and the \emph{belief multiplier} is the normalized fear factor
+\begin{equation}\label{eq:kappadef}
+\kappa_t:=\frac{U_t}{U^{\mathrm{RA}}}
+=\frac{\Exp_f[e^{\alpha J}g_t(J)^{\alpha}]}{\Exp_f[e^{\alpha J}]}\in(0,\infty).
+\end{equation}
+The \emph{investor-fears wedge} is the gap from the physical rate, $U_t-\lstar$.
+\end{definition}
+
+\noindent Built from the pre-jump shares $s^i_{t-}$ \eqref{eq:gtilt}, the predictable tilt is written $g_{t-}(\cdot)$ \emph{literally} in every disaster compensator below.
+
+\begin{proposition}[The disaster-fear bridge]\label{prop:fear}
+Under Assumptions~\ref{ass:dgp}--\ref{ass:market}, in the equilibrium of Proposition~\ref{prop:kernel}:
+\begin{enumerate}[label=(\roman*),leftmargin=2.2em]
+\item \emph{(tilted law)} the risk-neutral disaster law \eqref{eq:rncomp}--\eqref{eq:fearlaw} is the physical size density $f$ tilted by the risk-aversion factor $e^{\alpha x}$ and the belief factor $g_{t}(x)^{\alpha}$, with fear factor $U_t=\lstar\,\Exp_f[e^{\alpha J}g_{t}(J)^{\alpha}]$, each a functional of the \emph{current} state;
+\item \emph{(the bridge)} the fear factor factorizes into a preference benchmark $U^{\mathrm{RA}}$ and a belief multiplier $\kappa_t$,
+\begin{equation}\label{eq:bridge}
+U_t\;=\;U^{\mathrm{RA}}\,\kappa_t,
+\qquad
+U^{\mathrm{RA}}=\lstar\,\Exp_f[e^{\alpha J}],
+\qquad
+\kappa_t=\frac{\Exp_f[e^{\alpha J}g_t(J)^{\alpha}]}{\Exp_f[e^{\alpha J}]};
+\end{equation}
+\item \emph{(belief-driven variation)} holding $(\alpha,\lstar,F_J)$ fixed, $U^{\mathrm{RA}}$ is constant, so
+\begin{equation}\label{eq:spine}
+d\log U_t=d\log\kappa_t:
+\end{equation}
+all movement in the priced tail is movement in beliefs, and $f^{\mathbb Q}_t$, $\bar U_t$, and $U_t$ are functionals of the belief aggregate $g_t$ \eqref{eq:gtilt} alone.
+\end{enumerate}
+\end{proposition}
+
+\medskip\noindent A word on scope. The spot separation is a property of the rule-aware resale equilibrium---one law across horizons, Negishi weights fixed at date zero. Under an intrapersonal formulation, where each temporal self evaluates under her current model and the marginal value of wealth resets at a revision, the kernel's jump would carry a continuation-value ratio; were that ratio record-dependent, the spot tail itself could turn $\Psi_t$-measurable. The exactness of Proposition~\ref{prop:fear} is thus inherited from the equilibrium concept, not from lazy revision as such; we take the resale formulation as primitive and leave the intrapersonal comparison---individual wealth as a state, a different aggregation---to separate work.
+
+
+\noindent $U_t$ loads on the belief state $g_t$ and on no diffusive quantity---the exact zero volatility loading the AFT separation reports; the mapping to the measured BT and AFT objects is in Appendix~\ref{app:instprices}.
+
+\noindent Index options trade across \emph{maturities}, and a disaster-tail claim of maturity $\tau$ is exposed to the expected \emph{path} of the risk-neutral disaster law over $[t,t+\tau]$, not the instant alone; its \emph{price} adds the payoff mapping, discounting, window survival, and---for index claims---the valuation jump to that path (Section~\ref{sec:totest}; Appendix~B). The path's primitive is the \emph{forward fear factor}
+\begin{equation}\label{eq:fwdfear}
+F_t(\tau):=\Exp\bigl[U_{t+\tau}\mid\Fil_t\bigr]=U^{\mathrm{RA}}\,\Exp\bigl[\kappa_{t+\tau}\mid\Fil_t\bigr],\qquad \tau\ge0,
+\end{equation}
+the expected risk-neutral disaster intensity at horizon $\tau$, whose origin is the bridge
+$F_t(0)=U_t=U^{\mathrm{RA}}\kappa_t$. (The primitive risk-neutral \emph{point-forward} disaster intensity $\Exp^{\mathbb Q}[U_{t+\tau}\mid\Fil_t]$ is a structural input to maturity-$\tau$ option prices---which additionally integrate discounting, survival, the mark law, and the valuation jump---and is the model's counterpart of the option-implied forward tail objects of the affine surface literature \citep{andersenFusariTodorov2015}; the physical $F_t(\tau)$ equals it at the origin and departs for $\tau>0$ only by the forward-intensity risk premium, and the survival records enter both, so the record enters the positive-horizon maturity law under \emph{both} measures---at regular origins with finite local flow density, in the ordinary first-order slope---with weights differing by the forward-intensity premium, magnitudes that need not match, and the direct $\mathbb Q$ statement the one the option conclusions use.) Away from the origin, with
+$U^{\mathrm{RA}}$ fixed, the curve moves with
+the expected forward multiplier $\Exp[\kappa_{t+\tau}\mid\Fil_t]$---the path
+the cross-section is expected to trace, the belief \emph{dynamics}---so the surface relates to beliefs at
+every maturity, not only the shortest. Its positive-horizon maturity law carries the survival \emph{records} $\Psi_t$ of the standing models, which $S_t$ does not encode---at regular origins with finite local flow density, in the ordinary slope at first order; the precise statement---the record coordinate omitted by $Y_t$, benchmark residuals zero against their \emph{own} complete states and, against $Y_t$, only under spanning---is Theorem~\ref{prop:fwdterm}, once the dynamics of Section~\ref{sec:beliefdyn} are
+in place.
+
+\noindent We work throughout in the \emph{intensity channel}:
+the size law is common ($f_{\theta_i}=f$), so $r_i=\lambda_i/\lstar$ is $x$-free, the aggregate is the
+scalar $G_t=\Exp_{S_t}[(\lambda/\lstar)^{1/\alpha}]$ (Internet Appendix Corollary~\ref{cor:intensity}), and the multiplier is
+$U_t/U^{\mathrm{RA}}=G_t^{\alpha}$. This is the object the disaster-option literature inverts, and the setting
+of every quantitative result. Disagreement over the size index $\theta$ is a transparent extension---the
+aggregator $g_t$ then carries the full joint object and the whole shape $f^{\mathbb Q}_t$ moves with the
+cross-section---which we develop in closed form in the Internet Appendix; the few statements that
+invoke it are flagged.
+
+\noindent Two scope limits hold throughout: the deep disaster tail, not the frequent small jumps of the near-the-money surface; and a multi-year contraction idealized, as in \citet{wachter2013,gabaix2012}, by an instantaneous jump.
+
+\noindent The factorization's invariance to the Pareto weights, and the robustness of the wedge's sign, range, and stationary magnitude to that allocation, are collected in the Internet Appendix; Remark~\ref{rem:whichbeliefs} delimits which belief processes move the factor and which make it flat.
+
+\noindent The factorization prices \emph{any} cross-section of held beliefs: the spot option-implied tail identifies $\lstar\kappa_t$, a consumption-share-weighted aggregate of current beliefs. Whether that aggregate prices claims across maturities depends on whether it determines its own transition law. Section~\ref{sec:beliefdyn} shows that it does not.
+
+%==================================================================
+\begin{table}[t]\centering\small
+\caption{\textbf{The paper's state objects at a glance.} The public posterior $\rho_t$ accumulates on the entire public history and is \emph{not} in general recoverable from the since-adoption records inside $\Psi_t$; it is carried alongside, and $X_t=(\Psi_t,\rho_t)$ is the complete state.}\label{tab:states}
+\resizebox{\textwidth}{!}{\begin{tabular}{llll}
+\toprule
+Symbol & Object & Determines & Fails to determine\\
+\midrule
+$S_t$ & held-model cross-section & $U_t$, $\kappa_t$, $f^{\mathbb Q}_t$, $r_t$ & revision timing; forward curve\\
+$\rho_t$ & public full-history posterior & relocation destinations & ---\\
+$Y_t=(S_t,\rho_t)$ & complete current reduced state & every primitive local object & its own transition law\\
+$\Psi_t$ & record-resolved cross-section & deadlines, triggers & ---\\ $X_t=(\Psi_t,\rho_t)$ & complete state & the Markov dynamics; $v$, $\psi_t$ & ---\\
+$F^{0}_t(\tau)$, $\Exp^{\mathbb Q}_t[U_{t+\tau}]$ & primitive forward curves & the record channels' image & an option price by itself\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Belief records as the pricing state}\label{sec:beliefdyn}
+%==================================================================
+
+\noindent We turn the revision rule into a law of motion for the consumption-share-weighted cross-section of held models. Throughout the main text the menu is the \emph{finite} intensity menu of the quantitative sections, and re-selection is by maximal posterior mass under one fixed deterministic selector; the continuous menu, where the posterior mode depends on the reference density, is developed in the Internet Appendix with its convention stated there. The section states three objects---the model each investor holds and tests, the hazard at which she abandons it, and the law of motion they induce on the cross-section---and then develops their implications. We introduce only what those statements require; the single-agent foundation of the hazard is the companion paper's result \citep{teguiaEBH}, and the deadline structure, the common-destination lemma, and the proofs are in Internet Appendix~\ref{app:beliefdyn}.
+
+\subsection{The test object, the revision hazard, and the law of motion}\label{sec:testobject}
+
+\noindent An investor holds one disaster law $\phi=(\lambda,\theta)$ and tests it against her \emph{since-adoption record} $\mathcal R^i_t$ \eqref{eq:sizesample}---the count $n^i_t$ and realized sizes accumulated since she last revised, taken at regime age $\tau^i_t$. She keeps $\phi$ while that record stays unsurprising under it and abandons it for the menu's best alternative at a surprise; the re-selection target is the mode \eqref{eq:map} of the public second-order posterior $\rho_t$ \eqref{eq:secondorder}, common across investors. Two facts about this object organize what follows, stated here and established in Internet Appendix~\ref{app:beliefdyn}. First, the disaster count is informative about the held \emph{intensity}, so the test fires not only at a disaster but also in a long calm, when too few disasters have arrived to be consistent with the held $\lambda_i$. Second, the destination factorizes: because both the likelihood and the common prior separate across $\lambda$ and $\theta$, the joint re-selection mode splits into an intensity mode and a size mode taken separately (Lemma~\ref{lem:ident}(iii)).
+
+\noindent The kernel \eqref{eq:sdf} and the bridge \eqref{eq:bridge} aggregate held models by consumption share, so the object the law of motion governs is their consumption-share-weighted distribution. Three objects now appear together and are worth keeping distinct: the spot pricing state $S_t$, the consumption-share-weighted cross-section any belief model would carry; the public posterior $\rho_t$, the common destination a reviser re-selects to; and the record-resolved state $\Psi_t$, the cross-section together with the survival records---the coordinate that governs the forward surface and that $S_t$ does not encode.
+
+\begin{definition}[The spot pricing state]\label{def:pstate} The \emph{spot pricing state} $S_t$ is the consumption-share-weighted law of held models: the probability measure on
+$\Phi=\Lambda\times\Theta$ with $\int_\Phi h\,dS_t=\int_0^1 h\bigl(\phi_i(t)\bigr)\,s^i_t\,di$ for
+every bounded $h$. Write $\bar\lambda^S_t:=\int_\Phi\lambda\,dS_t=\int_0^1 s^i_t\lambda_i(t)\,di$ for
+the consumption-share-weighted mean held intensity.
+\end{definition}
+
+\noindent The pricing weight is type-attached: each consumption share $s^i_t$ evolves along investor $i$'s own path, and $S_t$ is the pushforward of those shares---never a weight field on $\Phi$. The projection is well posed because relative returns are functionals of the held model alone: the calm replicator drift $(\bar\lambda^S_t-\lambda_i)/\alpha$ and the disaster reweight $r(\phi_i,x)^{1/\alpha}$ (Internet Appendix Proposition~\ref{prop:selection}), so the tilt and every selection covariance below are defined on the held-model coordinate without reference to a state field.
+
+\begin{definition}[The record-resolved state]\label{def:fullstate}
+The \emph{record-resolved state} $\Psi_t$ is the consumption-share-weighted law of the full per-investor state: the probability measure on $\Phi\times\mathcal R\times[0,\infty)\times(0,1)$ with
+\[
+\int h\,d\Psi_t=\int_0^1 h\bigl(\phi_i(t),\,\mathcal R^i_t,\,\tau^i_t,\,\varepsilon^i\bigr)\,s^i_t\,di
+\]
+for every bounded $h$. Paired with the public posterior $\rho_t$, whose mode is the re-selection destination $\phi^*_t=\mathfrak m(\rho_t)$, it gives the \emph{complete state} $X_t:=(\Psi_t,\rho_t)$: continuation objects are functionals $v(X_t)$ and the generator acts on the pair. The held-model marginal of $\Psi_t$ is the pricing state,
+\begin{equation}\label{eq:marginal}
+S_t=\pi_\phi(\Psi_t),\qquad \pi_\phi:(\phi,\mathcal R,\tau,\varepsilon)\mapsto\phi.
+\end{equation}
+\end{definition}
+
+\begin{definition}[The post-disaster map]\label{def:postdisaster}
+At a disaster of size $x$, the post-disaster state $\Psi^x_t$ is obtained from $(\Psi_{t-},\rho_{t-})$ by, in order: (a) the share reweight $s^i_{t-}\mapsto s^i_{t-}r_i(x;t)^{1/\alpha}/g_{t-}(x)$, the tilt of \eqref{eq:gtilt}; (b) the record update $\mathcal R^i\mapsto\mathcal R^i\oplus x$; (c) re-evaluation of the test on the augmented record (Definition~\ref{def:rule}, Step~1); and (d) for every triggered rejector, the reset $(\mathcal R^i,\tau^i)\mapsto(\varnothing,0)$ with the held model relocated to the post-jump mode $\mathfrak m(\rho_{t-}\oplus x)$.
+\end{definition}
+
+\noindent A disaster therefore does two things at once: it moves consumption weight toward whoever was already fearful, and it can make many records fail together. Only the second moves beliefs---a self-re-adoption in (d) resets the window and moves nothing.\footnote{The destination in (d) reads the public posterior, so the jump is the $\Psi$-marginal of a map of $X_{t-}$ and $x$. \emph{Timing.} Three states appear at a disaster epoch and are kept distinct: the pre-jump $\Psi_{t-}$, at which every compensator and predictable intensity is evaluated; the reweight-only state after (a); and the final post-relocation $\Psi_t=\Psi^x_t$ after (d). Unsubscripted date-$t$ objects denote the final state, matching the aggregator convention of Definition~\ref{def:fear}.}
+\noindent Formally, $\Psi_t$ is a finite Borel measure on the per-investor state space $\Sigma:=\Phi\times\mathsf R\times\mathbb R_+\times(0,1)$ of tuples $(\phi,\mathcal R,\tau,\varepsilon)$, with $\mathsf R:=\bigsqcup_{n\ge0}\Jset^{\,n}$ the space of finite size records---a standard Borel space as a countable disjoint union of compacts; $\Sigma$ carries the product $\sigma$-algebra, $S_t=\pi_\phi\Psi_t$ is the pushforward under the first coordinate, and every integral against $\Psi_t$ runs over $\Sigma$; $S_t$ and $\Psi_t$ are thus random elements of standard Borel spaces of measures, so conditioning on them (Proposition~\ref{prop:decomp}) is well posed.
+
+
+\noindent The public posterior is carried alongside $\Psi_t$ because it accumulates on the entire public history, which the since-adoption records inside $\Psi_t$ need not encode. This is a statement about \emph{state sufficiency}, not minimality: on the global state space---arbitrary admissible configurations, and the interventions and stationary states used below---no map recovers $\rho_t$ from $\Psi_t$, which is what carrying the pair buys. On particular generated paths it can be redundant: from a homogeneous start over a finite horizon a positive mass has never revised, carrying $\tau=t$ and the entire public record, so $\rho_t$ is then $\Psi_t$-measurable. The
+instantaneous risk-neutral objects $\bar\lambda^S_t$, $g_t(\cdot)$, $U_t$, and $f^{\mathbb Q}_t$ see only the marginal $S_t$; the forward-looking valuation of Section~\ref{sec:prices} loads on the full pair $X_t=(\Psi_t,\rho_t)$ of Definition~\ref{def:fullstate}: we write $v(X_t)$ and $\mathcal A^{V}_{X}$; the shorthand $v(\Psi_t)$ appears only where $\rho_t$ does no analytic work---the calm boundary map of Lemma~\ref{lem:pricecont}; the post-disaster relocation \textup{(d)} reads $\mathfrak m(\rho_{t-}\oplus x)$ and is always on the pair. Markov, valuation, and residual statements in $\Psi_t$ are read on this pair throughout.
+
+\noindent The rate at which an investor abandons her model is the \emph{revision hazard}, the first passage of the since-adoption deviance to the tolerance boundary; its calm expression: with a clean record, rejection arrives on a schedule, the \emph{calm deadline}
+\begin{equation}\label{eq:deadlineDef}
+\Delta^\star(\phi,\varepsilon)\;=\;\inf\bigl\{\Delta>0:\ \bar\varepsilon\bigl((0,\varnothing);\phi,\Delta\bigr)\le\varepsilon\bigr\}\;<\;\infty,
+\end{equation}
+the first calm length at which the zero-count record itself becomes surprising, finite for every $(\phi,\varepsilon)$ (proved with the hazard in Internet Appendix~\ref{app:survival}). At a disaster the record gains a point and the test re-evaluates: an investor at $(\phi,\tau,\mathcal R,\varepsilon)$ is \emph{triggered} by a size-$x$ disaster iff her exact $p$-value at the updated record falls to her tolerance, $\mathbf 1\{\bar\varepsilon_{\phi,\tau}(\mathcal R\oplus x)\le\varepsilon\}=1$---the operative rule, which the scalar-threshold form $\{D_{\phi,\tau}(\mathcal R\oplus x)\ge r_{\phi,\tau}(\varepsilon)\}$ matches \emph{off lattice ties}, a partly rejected tie level belonging to the ordered event only through $B_{\phi,\tau,\varepsilon}$---so her trigger propensity---the physical arrival rate of her rejection---is $\lstar\,\pi(\phi,\tau,\mathcal R;\varepsilon)$, the mark-law probability that appending the realized disaster tips her record past tolerance \eqref{eq:triggerDef}.
+Internet Appendix~\ref{app:survival} develops the full hazard, and the deadline of Definition~\ref{def:rule} is its calm expression.
+
+\noindent Between revisions the cross-section drifts by \emph{selection} (Internet Appendix Proposition~\ref{prop:selection}); the economics is in Internet Appendix~\ref{app:beliefdyn}.
+
+\begin{proposition}[Law of motion of the pricing state]\label{prop:Sdynamics}
+In the equilibrium of Proposition~\ref{prop:kernel}, for every bounded $h$ on $\Phi$ the pricing state evolves through three channels.
+\begin{enumerate}[label=(\roman*),leftmargin=2.2em]
+\item \emph{(Selection drift, in calm.)}
+\begin{equation}\label{eq:Sdrift}
+\frac{d}{dt}\langle h,S_t\rangle\Big|_{\mathrm{sel}}=\tfrac1\alpha\int_\Phi\bigl(\bar\lambda^S_t-\lambda\bigr)\,h(\phi)\,S_t(d\phi).
+\end{equation}
+
+\item \emph{(Calm switch flow.)} Investors reaching their calm deadlines leave their held models and arrive at the common destination $\phi^*_t=\mathfrak m(\rho_t)$, the same for every investor revising at $t$ (Internet Appendix Lemma~\ref{lem:commonpost}). Aggregated, they contribute
+\begin{equation}\label{eq:Sswitch}
+d\langle h,S_t\rangle\Big|_{\mathrm{sw}}=\int_\Phi\bigl[h(\phi^*_t)-h(\phi)\bigr]\,\Phi^{\mathrm{sw}}(dt,d\phi),
+\end{equation}
+a finite signed measure in $t$. Disaster-triggered switches are \emph{not} part of this term.
+
+\item \emph{(Disaster jump.)} At a disaster of size $x$ the state jumps in two steps, the marginal of the post-disaster map of Definition~\ref{def:postdisaster}. First the shares reweight,
+\begin{equation}\label{eq:Sdisaster}
+\widetilde S^{x}_{t}(d\phi)=\frac{r(\phi,x)^{1/\alpha}}{g_{t-}(x)}\,S_{t-}(d\phi),
+\qquad r(\phi,x)=\frac{\lambda f_\theta(x)}{\lstar f(x)};
+\end{equation}
+then every triggered switcher relocates to $\phi^*_t$ with record and age reset. Both steps are a single jump at the disaster epoch, not a continuous rate.
+\end{enumerate}
+\end{proposition}
+
+\noindent The three channels are the paper's engine, and only two of them move beliefs. Selection reweights models that are already held; the calm flow and the disaster trigger are what actually replace them.\footnote{In (ii) the deadlines are the general first passages of the exact criterion, on zero-count \emph{and} positive-count records alike, the blank-record schedule $\Delta^\star$ being the clean special case. Off atoms the flow is continuous and of finite variation, with $dt$-density $\int[h(\phi^*_t)-h(\phi)]\,\Phi^{\mathrm{sw}}_t(d\phi)$ wherever the calm-deadline law admits a local density; the tolerance pushforward through the deadline map may also carry a singular-continuous component (Assumption~\ref{ass:fwdreg}), contributing continuously without a $dt$-density. On a flat deadline level set of positive $G$-mass the term carries a predictable finite-variation jump---deadline dates are announced, adoption dates and types being $\mathcal F_t$-measurable coordinates of the state---which by Lemma~\ref{lem:pricecont} leaves every traded price continuous. In (iii) the triggered set is evaluated on the record-resolved state $\Psi_{t-}$, not on $\Phi$, so $S_t$ is not a partition of $S_{t-}$ over $\Phi$: the relocation acts on $\Psi$, and \eqref{eq:Sdisaster} equals $S_t$ exactly when the triggered set is empty or its members self-re-adopt their incumbents. Away from deadline atoms the calm evolution is the continuous sum of (i) and (ii); at a predictable deadline atom of positive $G$-mass whose destination differs from the incumbents', the switch term steps and $S_t$ jumps in total variation, while every traded price stays continuous (Lemma~\ref{lem:pricecont}).}
+Under size disagreement the disaster tilt loads on $S_t$ through the aggregator $x\mapsto g_t(x)$ of \eqref{eq:gfunctional}, which by the spanning condition (Assumption~\ref{ass:family}(v)) no finite collection of linear moments of $S_t$ determines on the full-support class $\mathcal S$ of the proof (densities bounded below on $\Phi$): two states in $\mathcal S$ share any finite moment set yet price disasters differently. On $\mathcal S$ the instantaneous risk-neutral law $(U_t,f^{\mathbb Q}_t)$ is therefore infinite-dimensional in $S_t$.\footnote{This rules out any finite collection of \emph{linear} moments; the reduction is in fact tighter---no \emph{continuous} finite-dimensional statistic of $S_t$ is sufficient for $(U_t,f^{\mathbb Q}_t)$ under size disagreement (Proposition~\ref{prop:nostatecont}, Internet Appendix~\ref{app:survival}, by Brouwer's invariance of domain). The continuity qualifier is essential: in the weak topology $\mathcal P(\Phi)$ is Polish, so a measurable bijection furnishes a discontinuous one-dimensional sufficient statistic.}
+
+\smallskip\noindent The impossibility is an ambient-class statement: dynamically reachable cross-sections---pushforwards of the type law from the homogeneous start---can be atomic and lie outside $\mathcal S$, and what fails on the reachable family is not a finite size-mixture statistic but the record channel, Theorem~\ref{prop:fwdterm}(iii). Under the common size law $g_t(x)\equiv G_t=\int_\Phi(\lambda/\lstar)^{1/\alpha}S_t(d\phi)$, the consumption-share-weighted power mean of intensity beliefs: $\kappa_t=G_t^{\alpha}$ and $f^{\mathbb Q}_t=e^{\alpha x}f(x)/\Exp_f[e^{\alpha J}]$. The size channel's general statements are Internet Appendix~\ref{app:setup} and~\ref{app:survival}.
+
+\noindent The triggered set is genuinely record-level: investors sharing a held model
+$\phi$ may carry different $(\mathcal R,\tau,\varepsilon)$ and so need not trigger together.
+
+
+\noindent The derivation---the deadline structure, the finiteness of the switch flow, and the price-continuity of its predictable jumps---is in Internet Appendix~\ref{app:beliefdyn}.
+
+\subsection{What the law of motion implies}\label{sec:implications}
+
+\noindent The three forces give the wedge its \emph{fast-in, slow-out} shape.
+
+\smallskip\noindent \emph{Disaster impact.} A disaster is the synchronized, unpredicted shock. It moves $\bar\lambda^S_t$ up at one instant through the share reweight, whenever $\lambda$ is positively associated with $r(\cdot,x)^{1/\alpha}$, and triggered switchers all land on the common mode $\phi^*_t$ (Internet Appendix Lemma~\ref{lem:commonpost}), so the repricing is a coordinated wave rather than idiosyncratic noise. The relocation adds to the jump under the complacent-switcher condition of Proposition~\ref{prop:crisis}.
+
+\smallskip\noindent \emph{Calm relaxation.} Selection and the calm switch flow are the staggered relaxation, both pushing $\bar\lambda^S_t$ down---the switch flow under monotone re-selection---but only as fast as the surviving disagreement that selection consumes, spread across the population by the dispersion of deadlines. Calm relocations synchronize only at the predictable deadline atoms that Proposition~\ref{prop:selection}(ii) permits.
+
+\smallskip\noindent \emph{What the signs do and do not fix.} These directions hold in a finite-history regime: monotone re-selection applies once the public mode has followed the calm evidence down, while in the locked stationary limit with a fearful projection the switch flow turns nonnegative and the relaxation runs through selection and turnover instead.\footnote{The equations fix directions only. The wedge's magnitude waits on the turnover-augmented cross-section of Section~\ref{sec:calibration}, and these signs are the wave priced in Section~\ref{sec:crisis}.}
+
+\noindent The law of motion is not autonomous in the cross-section. The instantaneous tail reduces to the scalar $G_t$ in the baseline (Internet Appendix Corollary~\ref{cor:intensity}), but the switch flow draws on the record-resolved $\Psi_t$ and its relocation destination on $m(\rho_t)$, so the \emph{forward} surface depends on $X_t=(\Psi_t,\rho_t)$ even where the instantaneous tail does not.
+
+\noindent A last implication is that the dispersion the cross-section carries is manufactured, not assumed: investors identical in priors, data, preferences, and initial model---heterogeneous only in their surprise tolerances---watching one path \emph{become} a nondegenerate cross-section.
+
+\begin{proposition}[Endogenous emergence of disagreement]\label{prop:emergence}
+Start from the homogeneous configuration of Assumption~\ref{ass:tolerance}, so $S_0=\delta_{\phi_0}$ and $\Var_{S_0}(\lambda)=0$. There is a finite $t>0$ with $\Var_{S_t}(\lambda)>0$ whenever either
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em,topsep=2pt,itemsep=1pt]
+\item \emph{(disaster split)} the first disaster $T_1$ precedes the earliest calm deadline, the cohort rejecting on the updated one-count record is a strict subset of positive $G$-mass, and the common destination differs from the incumbent \emph{in intensity}; or
+\item \emph{(staggered calm)} the calm-deadline map $\varepsilon\mapsto\Delta^\star(\phi_0,\varepsilon)$ is non-constant on a positive-$G$-mass set, the calm intensity mode steps strictly downward between two such groups' deadlines, the path stays disaster-free long enough for both to reach them, and the evolved schedule has no tie at the first post-step model-moving crossing.
+\end{enumerate}
+\end{proposition}
+
+\noindent Disagreement is generated by the rule, not assumed. Investors begin identical in beliefs and differ only in tolerance. Tolerance heterogeneity creates dispersion in \emph{records and ages} whenever deadlines differ; it creates \emph{held-model} disagreement when a differential disaster trigger, or a change in the public re-selection destination, moves a positive-mass subset to another model---an early group whose deadline arrives before the destination changes simply self-re-adopts.\footnote{A positive-$G$-mass split transfers to positive $S_t$-mass by the absolute continuity established in the proof. In (a) the population is still homogeneous at $T_1^-$, so the post-disaster surprise of the one-count record over $(0,T_1]$ is the operative trigger; a size-only move, with $\lambda$ unchanged, would leave $\Var_S(\lambda)=0$. In (b) the calm intensity mode $\tau\mapsto\lambda^{\mathrm m}_\tau$ is weakly non-increasing and steps on the finite menu (Internet Appendix Remark~\ref{rem:support}); the no-tie condition asks that no pre-step self-re-adopter's next deadline coincide with the crossing, so positive incumbent mass remains when the crossing group relocates. The dispersion date is the first evolved deadline at which the destination differs from the incumbent while positive $G$-mass still holds it: a group whose deadline precedes the step self-re-adopts, its clock resetting without dispersion, and the split arrives at the first post-step crossing. With an atomless deadline pushforward the variance opens after a positive-mass set of deadlines has elapsed rather than at a first individual crossing.}
+
+\medskip\noindent The section brackets the pricing question. The cross-section $S_t$ prices the spot tail (Section~\ref{sec:setup}); its transition law is not a functional of $S_t$, because the switch flow and the disaster relocation consult the records and tolerances that $\Psi_t$ carries and $S_t$ does not (Proposition~\ref{prop:Sdynamics}). Section~\ref{sec:prices} derives where those additional coordinates enter equilibrium prices.
+
+
+%==================================================================
+\section{Pricing across maturities}\label{sec:prices}
+%==================================================================
+\noindent The law of motion in hand, we price across maturities.
+
+\noindent Sections~\ref{sec:setup} and~\ref{sec:beliefdyn} separate the state that prices the spot tail from the state that governs its evolution. This section derives how that separation appears across maturities: the theorem first, then the decomposition that organizes its empirical content, then the time series of the wedge. Every result is state-contingent---valid for any cross-section and free of demographic assumptions; only unconditional averages await the stationary primitive of Internet Appendix Remark~\ref{rem:concentration}.
+
+\subsection{The forward tail}\label{sec:fwdterm}
+
+\noindent Proposition~\ref{prop:statereduction} says the instantaneous tail is pinned by $S_t$, while the forward-looking objects are naturally represented on the complete state and their continuation law is not autonomous in $S_t$. The next result makes that gap operational. It locates exactly where the
+record-resolved state enters the \emph{term structure} of the risk-neutral tail, gives the channels their signs, and shows the dependence is a property of the revision rule rather than of the disaster law---a residual relative to $Y_t$, zero for a benchmark only against its own complete state or when $Y_t$ spans it. Stated symmetrically: a rule-aware investor's full continuation-relevant subjective law carries her anticipated revisions, so the matched pairs below differ in that full law by construction; the theorem's content is that the \emph{current local} disaster-law cross-section---held models, the spot compensator, and the short rate---does not close, and the additional continuation-relevant coordinate is exactly the record.
+
+\begin{definition}[Forward fear factor]\label{def:fwdfactor}
+The \emph{risk-neutral forward fear factor} is $F^{\mathbb Q}_t(s):=\Exp^{\mathbb Q}_t[U_{t+s}]$, the expected future risk-neutral disaster intensity at horizon $s$; $F_t(s)$ of \eqref{eq:fwdfear} is its physical counterpart.\footnote{This is a \emph{primitive} object. It enters option prices only through the instrument transformation of Proposition~\ref{prop:claims} and Remark~\ref{rem:puts}, which adds discounting, survival, the size-payoff integral, and the valuation jump.}
+\end{definition}
+
+\begin{definition}[Belief-sufficient benchmark]\label{def:beliefsuff}
+A benchmark is \emph{belief-sufficient} if its maintained pricing state $Z_t$---a current belief state, however rich: a full Bayesian posterior, a smooth-ambiguity second-order state---is sufficient for its own transition law.
+\end{definition}
+
+\begin{assumption}[Forward regularity]\label{ass:fwdreg}
+(a) Likelihood ratios are bounded on the menu. (b) The calm flow $\Phi^{\mathrm{sw}}_t$ of held models reaching their scheduled revision at $t$ is a finite measure with finite aggregate mass on finite horizons; predictable atoms are permitted. (c) \emph{Regular origin}: at $s=0$ the deadline flow admits a local density, with no deadline atom or classification boundary there.\footnote{(a) is immediate on the finite intensity menu; the size-channel bound is Assumption~\ref{ass:family}. In (b) the scheduled revision is the blank-record deadline $\Delta^\star(\phi,\varepsilon)$ \eqref{eq:deadlineDef} on a clean record and the record-dependent first exit of Proposition~\ref{prop:lawofmotion} on a positive-count record; finiteness is Proposition~\ref{prop:crisis} and Internet Appendix Lemma~\ref{lem:aggnonexp}. In (c) the deadline map is locally $C^1$, finite-to-one, with nonzero derivative on each active branch. Without (c) the forward differential is still a signed Stieltjes measure of locally finite variation, with an absolutely continuous part, a possible singular-continuous part---the tolerance law $G$ is continuous and strictly increasing but need not be absolutely continuous---and an atom at each predictable deadline date carrying the $\mathbb Q$-survival-weighted relocation increment.}
+\end{assumption}
+
+\begin{theorem}[Spot aggregation and record-dependent forwards]\label{prop:fwdterm}
+Under Assumptions~\ref{ass:dgp}--\ref{ass:market} and~\ref{ass:fwdreg}, in the intensity channel:
+\begin{enumerate}[label=(\roman*),leftmargin=2.2em]
+\item \emph{(The level reads the cross-section.)} $F^{\mathbb Q}_t(0)=F_t(0)=U_t=U^{\mathrm{RA}}\kappa_t$ is a functional of $S_t$ alone.
+
+\item \emph{(The slope reads the record.)} At a regular origin the right-hand slope exists and
+\[
+\partial_s^+F^{\mathbb Q}_t(0)
+=\underbrace{\mathrm{b}^{\mathbb Q}_S(S_t)}_{\text{selection and reweight}}
+\;+\;\underbrace{\Gamma^{\mathbb Q}(X_t)}_{\text{scheduled calm and disaster-triggered revisions}},
+\]
+where $\mathrm{b}^{\mathbb Q}_S$ is $S_t$-measurable and the revision term $\Gamma^{\mathbb Q}(X_t)=U_t\,c_{\mathrm{sw}}(\Phi^{\mathrm{sw}}_t;\rho_t)+\Theta^{\mathbb Q}_{\mathrm{sw}}(X_t)$ is a functional of the complete state $X_t=(\Psi_t,\rho_t)$. On the admissible complete-state space it need not factor through $S_t$; no induced-support local-generator separation is claimed here, and Theorem~\ref{thm:reachstrong} separately proves reachable finite-horizon nonclosure.
+
+\item \emph{(Two complete states, one reduced state.)} If two states share the reduced state $Y_t=(S_t,\rho_t)$ and satisfy $\Gamma^{\mathbb Q}(X_t)\neq\Gamma^{\mathbb Q}(X'_t)$, they have the same primitive spot intensity and different initial forward slopes. This is a conditional statement about matched states. Theorem~\ref{thm:reachstrong} separately establishes reachable same-$Y_t$ states with different \emph{finite-horizon} continuation laws, even though their origin generators can coincide.
+
+\end{enumerate}
+\end{theorem}
+
+\begin{remark}[Benchmark conditioning]\label{rem:benchcond}
+Conditioning on a model's own complete state removes its residual by construction: every belief-sufficient benchmark has an identically zero forward residual against its own $Z_t$, exactly as this paper's objects have zero residual against $X_t$. The substantive comparison is at the fixed information set $Y_t$, where the residual is zero only when $Y_t$ spans the relevant $Z_t$-functions.
+\end{remark}
+
+\begin{proposition}[Local refinement of the wedge]\label{prop:wedgelocal}
+Under the hypotheses of Theorem~\ref{prop:fwdterm}, for $X_t$ and $X'_t$ sharing $Y_t$, the wedge $F^{\mathbb Q}_t(s)-F^{\mathbb Q\prime}_t(s)$ is zero at $s=0$, is $O(s)$ at a regular origin, and is first-order nonzero exactly when $\Gamma^{\mathbb Q}(X_t)\neq\Gamma^{\mathbb Q}(X'_t)$. At the matched date, conditional on the no-disaster branch, the disaster-trigger term is absent: if the weighted calm-flow contribution is lower in one state, that state has the weakly lower \emph{initial} forward slope. Subsequent finite-horizon propagation is governed by the complete-state dynamics and need not preserve this local order without further conditions.
+\end{proposition}
+
+\noindent Three claims are distinct. Theorem~\ref{prop:fwdterm} is \emph{local}: it compares regular-origin generators at a matched date. Theorem~\ref{thm:reachstrong} is the \emph{finite-horizon existence} result: under one common initial state, prior, tolerance law and rule, two positive-probability events share $Y_{t_0}$ exactly but assign different scheduled-revision \emph{mass} over $(0,h]$, producing different continuation laws and different prices for a bounded future claim---their origin generators may coincide, and may both be zero. And the aged/fresh exercises are \emph{off-support interventions} that reset records at fixed $Y_t$.
+
+\smallskip\noindent\emph{Local versus finite horizon.} The split in Theorem~\ref{prop:fwdterm}(ii) concerns the generators at the matched date. Once revisions move $S_{t+s}$, ordinary selection and disaster reweighting propagate the wedge as well. The full-horizon wedge law is Markov in the complete state $X_t$, not autonomous in $S_t$. Theorem~\ref{thm:reachstrong} is different: it proves reachable finite-horizon nonclosure even though the two origin generators in its construction can coincide. The theorem is stated for the rule-aware resale equilibrium; realized kernel increments admit the frozen-model representation of Lemma~\ref{lem:naive}, while continuation prices use the rule-induced revision law.
+
+\smallskip\noindent\emph{Pairwise versus population residuals.} Part~(iii) is a pairwise implication at fixed $Y_t$. Under Proposition~\ref{prop:decomp}'s additional $L^2$ regular-origin conditions, the conditional $Y_t$-residual is first-order nonzero exactly when $\operatorname{Var}(\Gamma^{\mathbb Q}(X_t)\mid Y_t)>0$ on a set of positive probability. pairwise separation by itself supplies neither that conditional support nor the population $L^2$ expansion.
+
+\smallskip\noindent\emph{Compensator versus realized jump.} The compensator terms are per-arrival contributions to the local forward slope. A realized disaster also reweights consumption shares and may trigger relocation; its realized price effect is the corresponding state jump, not the compensator itself. The calm flow is predictable and pathwise identical under $\Prob$ and $\mathbb Q$; the trigger \emph{set} is unchanged pathwise, while the measure change alters the pricing weight on the disaster-triggered increment.
+
+\smallskip\noindent\emph{Benchmark conditioning.} Every model's prices are measurable with respect to its own complete maintained state. Its own-state residual is therefore zero. A residual relative to $Y_t$ vanishes only when $Y_t$ spans the relevant functions of that complete state; omitting a richer sufficient current state can otherwise create a $Y_t$-residual without violating belief sufficiency.
+
+\noindent The projection itself is generic---any conditioning state supports one, and a benchmark's zero \emph{own}-state residual is definitional; the content is the comparison at the \emph{fixed} information set $Y_t$---which maintained states close the transition there (Remark~\ref{rem:fwdsignature} names the mechanism restrictions that fail it). A heterogeneous Bayesian economy is one such benchmark, because each investor's posterior is a sufficient statistic for her own future belief, so the consumption-share-weighted cross-section \emph{over full posteriors} is itself Markov (retaining only a reduced statistic---a posterior mean---need not be); an affine latent-state specification and a representative filtering economy are others (single-agent case: Internet Appendix~\ref{app:bayes}). It is what the term-structure test isolates, under the maintained spanning of Section~\ref{sec:totest} (Remark~\ref{rem:fwdsignature}). Suppose the option-state controls span the relevant $Y_t$-functions and carry no record information beyond them. Then conditioning on them removes $B_t(Y_t)$ and leaves the full residual $\mathcal H_t(X_t)$. With $\alpha>1$ current options can themselves load on records through $\psi$, and conditioning then identifies only the control-orthogonal component $\mathcal H_t-\Exp[\mathcal H_t\mid\mathcal C_t]$.\footnote{Because $Y_t=(S_t,\rho_t)$, the controls must carry the public posterior as well as the held cross-section; the exclusion condition---no record information beyond $Y_t$---is exact under log utility, where $\psi\equiv1$.} Either way the records carry how, and for how long, current beliefs have survived. What a nonzero residual rejects is closure on the maintained controls; it rejects a \emph{belief-sufficient} benchmark only when those controls also span the relevant functions of that benchmark's own complete state $Z_t$. A benchmark carrying a richer sufficient current belief state can otherwise produce a $Y_t$-residual without violating belief sufficiency.
+
+
+
+\noindent The instantaneous price objects---the short rate, the price--dividend ratio, and the disaster premium---are placed in this decomposition and derived in Appendix~\ref{app:prices}: the short rate and the risk-neutral tail carry no residual, while the price--dividend ratio and the premium level \emph{can carry} the survival-history residual through $v(X_t)$, strict separation of a given payoff being payoff-specific.
+
+\begin{remark}[The observable signature, and what it is not]\label{rem:fwdsignature}
+Theorem~\ref{prop:fwdterm} yields a cross-maturity restriction and fixes the maturity at which it bites. The \emph{level} of the arrival component is pinned by $S_t$: conditional on it, age structure is irrelevant there. The record enters the \emph{slope}---zero at horizon zero, first order at a regular origin---as a residual loading relative to $Y_t=(S_t,\rho_t)$.\footnote{The index-put level additionally carries the record through the valuation jump $\psi_t$ (Remark~\ref{rem:puts}); in general the slope dependence runs through the Stieltjes deadline measure. A benchmark sets that residual to zero relative to its \emph{own} complete state, and relative to $Y_t$ exactly when $Y_t$ spans it.}
+
+Record proxies span the two named channels---calm-deadline \emph{proximity}, coded so that larger means nearer, and disaster-trigger propensity---not the state itself. A nonzero residual is mechanism-aligned evidence only under the maintained pricing-map, state-spanning, proxy-relevance, and functional-form conditions; it is not by itself identification of lazy testing. A null counts against the proxied channels under the same conditions, not against the class distinction.\footnote{Under the maintained pricing-map, spanning, proxy-relevance, and functional-form conditions: opposing effects, horizon mismatch, or nonlinear loadings can zero the estimate with the channels active. The predicted slope coefficient on proximity is negative.}
+
+What a nonzero residual rejects is closure on the maintained control state, hence any benchmark whose complete state those controls span. Richer belief-sufficient states are not excluded, and neither is every history-bearing alternative: staggered adjusters on record-independent clocks---optimal-inattention intervals, endogenous but held-model-independent \citep{abelEberlyPanageas2013}, and exogenous staggering \citep{bacchettaVanWincoop2010}---also escape it.
+
+Attributing the residual to \emph{testing} rests on two restrictions the surprise test generates jointly: calm deadlines that shorten in the held intensity, so the fearful revise down sooner; and a disaster-fired \emph{upward} re-anchoring wave arriving together with the consumption-share reweight, with record dependence beyond the clock's own enlarged state. The first alone is not distinctive---a model-dependent clock $d(\lambda)$ can mimic that ordering---so the content lies in the conditional record dependence and the joint trigger pattern.\footnote{Internet Appendix Proposition~\ref{prop:clock} makes the comparison exact.}
+
+Finally, the combined unconditional slope is unsigned, the two channels opposing, so the signed prediction is calm-conditional: under monotone re-selection, greater proximity of the fearful mass to its deadlines lowers the calm-conditional forward slope. This is a statement about the model's conditional law, carried to data only by the controlled tranche or a structural extraction, not by ex-post subsetting of realized spreads.\footnote{The residual is a finer object than raw path dependence \citep{guyonLekeufack2023,andresBoumezouedJourdain2024}: the rule's signature is what survives the current pricing state, entering where the raw effect fades. The test design, its identification assumptions, and the implementation are in Section~\ref{sec:totest}.}
+\end{remark}
+
+
+
+
+
+
+
+
+\begin{remark}[The pricing-measure point-forward object]\label{rem:Qforward}
+Theorem~\ref{prop:fwdterm} is stated under the pricing measure, but its object remains the primitive point-forward disaster intensity, not an observed option price. Mapping its residual to an option-implied surface requires the maintained instrument-pricing transformation and state-spanning conditions of Section~\ref{sec:totest}; any traded residual inherits those conditions.
+\end{remark}
+
+\begin{remark}[No Markov closure on the spot state]\label{rem:noclosure}
+No transition law on the spot pricing state alone reproduces the equilibrium term structure: the aged/fresh pair is an illustrative matched-state \emph{intervention}---records reset at fixed $Y_t$---and it shares $S_t$, hence the spot tail $U_t$, the size law $f^{\mathbb Q}_t$, and the short rate $r_t$, while the two forward curves differ, so any candidate closure on the spot state assigns two continuations to one state and fails at the first horizon. The failure is not an artifact of constructed states: on the \emph{induced} support, Theorem~\ref{thm:reachstrong} exhibits two \emph{positive-probability} disaster-time events---one common initial state, prior, tolerance law, and rule; probability $3.3\times10^{-4}$ each---that share the reduced state $(S_{t_0},\rho_{t_0})$ exactly while their scheduled-revision measures assign mass one and mass zero on the same near-term window, so no kernel on $(S,\rho)$ reproduces both under $\Prob$ or $\mathbb Q$; a finite current option block need not close it either---the traded witness's two states share four quotes exactly---while closure on the entire instantaneous surface is not ruled out. The record-resolved pair $(\Psi_t,\rho_t)$ is the Markov state; the insufficiency is a property of the coarse state, not of the model.
+\end{remark}
+
+\noindent The negative statement has a positive converse: in the binary channel the curve can be \emph{inverted}, and what it returns is precisely the record content the theorem says it carries.
+
+\begin{proposition}[Term-structure inversion]\label{prop:inversion}
+Consider the baseline economy in the binary intensity channel ($\Phi=\{\lambda_{lo},\lambda_{hi}\}$, common size law) under monotone re-selection, on a calm window $[0,\bar S]$ over which the public re-selection destination is the complacent model throughout (so no destination is fearful and fearful self-re-adoptions cannot occur); let $F^{0}_t(u)$, $u\in[0,\bar S]$, denote the calm-conditional forward tail path---the value of $U_{t+u}$ along the no-disaster continuation. Write $z_i:=(\lambda_i/\lstar)^{1/\alpha}$ and let $s_{t+u}$ denote the fearful consumption share. Given the menu and preferences:
+\begin{enumerate}[label=(\roman*),leftmargin=2.2em]
+\item the curve determines the share path,
+$s_{t+u}=\bigl[(F^{0}_t(u)/U^{\mathrm{RA}})^{1/\alpha}-z_{lo}\bigr]/(z_{hi}-z_{lo})$,
+a c\`adl\`ag path with downward jumps exactly at the deadline atoms;
+\item the deadline-flow measure of fearful-held consumption share on $(0,\bar S]$ is identified as
+\[
+dA_t(u)\;=\;-\,ds_{t+u}\;-\;\frac{\lambda_{hi}-\lambda_{lo}}{\alpha}\,s_{t+u}(1-s_{t+u})\,du\;\ge\;0,
+\]
+the curve's excess decline over the selection benchmark;
+\item conversely, two record-resolved states sharing $\bigl(s_t,\,dA_t\ \text{on}\ (0,\bar S]\bigr)$ generate the same calm-conditional curve on $[0,\bar S]$: the curve's information content is exactly the pair $(s_t,dA_t)$. \end{enumerate} \end{proposition} \noindent Off the stated regime the identification is of the \emph{net effective surrender} measure: with $dA_{HL}$ the fearful-to-complacent and $dA_{LH}$ the complacent-to-fearful consumption-share flows at deadlines, the share path obeys $ds_{t+u}=-\frac{\lambda_{hi}-\lambda_{lo}}{\alpha}s(1-s)\,du-dA_{HL}+dA_{LH}$, so the curve pins $dA_{HL}-dA_{LH}$, a signed measure; self-re-adoptions reset records without moving $s$, so they are invisible to the curve, and the all-tests reading of $dA_t$ requires exactly the regime hypothesis above.
+
+\noindent The primitive spot tail prices current fear; in the binary calm regime the primitive forward curve identifies its effective \emph{surrender schedule}: $dA_t$ is the consumption-share-weighted schedule on which the beliefs now held are due to be re-tested and, in this regime, surrendered---the market-implied \emph{effective surrender schedule} of current fear: its mass is bounded by the currently fearful share, self-re-adoptions are outside it, and it is a signed measure outside the one-directional regime, so it is not a survival distribution. The inversion is exact given the calibrated constants, as the spot literature inverts the tail \citep{backusChernovMartin2011,chenJoslinTran2012}; ages and tolerances are not separately recovered, nor need they be---$(s_t,dA_t)$ is the record functional the surface prices. Under turnover the selection benchmark gains the known drift $\Omega(\pi_{hi}-s)$; after removing it, the curve identifies the \emph{aggregate} effective surrender flow of the living population, cohorts entering after $t$ included---recovering the date-$t$ incumbents' schedule alone additionally requires cohort deconvolution under the supplied entrant law, and the turnover panel reports recovery of the total flow given that law. The calm-conditional object has no ex-post traded equivalent: restricting a calendar spread to realized no-disaster samples does not price the conditional claim, and the unconditional spread's sign is left open (disaster-time channels push up, the calm-deadline channel down, the trigger unsigned outside the complacent-switcher condition); the controlled first-arrival tranche of Corollary~\ref{cor:spread} remains the instrument whose \emph{ex ante} payoff isolates the window (Remark~\ref{rem:puts}); the proof accompanies the theorem's.
+
+
+\noindent The traded counterpart is Corollary~\ref{cor:spread} (Appendix~\ref{app:prices}): the corollary's exact object is the discounted disaster-\emph{count} claim; read as a controlled calendar tranche of deep index puts---adding the mark payoff and the $\psi$ transformation (Proposition~\ref{prop:claims}, Remark~\ref{rem:puts})---it holds to first order in the tranche width and carries the theorem's forward wedge, the short-rate path entering through the same record channel, its record component (not the rate itself) vanishing with it for any benchmark whose complete state the maintained controls span (Remark~\ref{rem:benchcond}).
+
+\noindent From counts to traded puts: a deep-out-of-the-money put calendar spread filters arrivals through sizes, discounting, and the record-bearing valuation jump $\psi$; to the corollary's order it is the discounted forward integral of a per-arrival value against the mark-resolved compensator, the record entering through the arrival-and-state path \emph{and} through $\psi$---present already in the level and moving thereafter. Remark~\ref{rem:puts} (Internet Appendix~\ref{app:instprices}) states the mapping, the frozen-$\psi$ reading, and how the residual test applies to controlled put-calendar tranches.
+
+\noindent The mapping from the model's objects to the measured ones---the BT wedge, the AFT tail factor, the calendar tranche---is completed in Appendix~\ref{app:instprices}.
+
+\smallskip
+
+\subsection{The time series of the wedge}\label{sec:crisis}
+%==================================================================
+\noindent A disaster is an impulse; this subsection traces the response of the priced objects assembled above. The engine is market selection on the realized path \citep{blumeEasley2006,koganRossWangWesterfield2006}: a disaster vindicates the fearful at a stroke, the ensuing calm vindicates the complacent only gradually, and the result is a fast jump and a slow, staggered relaxation \citep{andersenFusariTodorov2015}. Throughout we keep the descriptive
+mean belief $\bar\lambda^S_t=\int_\Phi\lambda\,S_t(d\phi)$ distinct from the priced fear factor $U_t$:
+the kernel prices the power mean, not the mean (Section~\ref{sec:setup}).
+
+\begin{proposition}[Disaster jump and calm erosion]\label{prop:crisis}
+In the equilibrium of Proposition~\ref{prop:kernel}, in the intensity channel, with $\Var_{S_t}$ and $\Cov_{S_t}$ taken under $S_t$:
+\begin{enumerate}[label=(\roman*),leftmargin=2.2em]
+\item \emph{(Calm erosion.)} Between disasters the mean belief obeys the signed-measure identity
+\begin{equation}\label{eq:price}
+d\bar\lambda^S_t=\underbrace{-\tfrac1\alpha\,\Var_{S_t}(\lambda)\,dt}_{\text{selection}\,\le\,0}
++\underbrace{\int_\Phi\bigl(\lambda(\phi^*_t)-\lambda\bigr)\,\Phi^{\mathrm{sw}}(dt,d\phi)}_{\text{calm switch flow}} .
+\end{equation}
+On an interval where the switch flow is absolutely continuous, $\Phi^{\mathrm{sw}}(dt,d\phi)=\varphi^{\mathrm{sw}}_t(d\phi)\,dt$, this gives the ordinary derivative $d\bar\lambda^S_t/dt=-\tfrac1\alpha\Var_{S_t}(\lambda)+\int_\Phi(\lambda(\phi^*_t)-\lambda)\,\varphi^{\mathrm{sw}}_t(d\phi)$. A predictable deadline atom is a downward jump in $\bar\lambda^S$ under monotone re-selection, and any singular-continuous flow stays in measure form.
+On the part of the switch set with no disaster since adoption the destination intensity is non-increasing, so the switch-flow term is non-positive there. Call $\lambda(\phi^*_t)\le\lambda$ on the \emph{full} switch set the \emph{monotone-re-selection condition}.
+
+\item \emph{(Disaster jump.)} At a disaster of size $x$ the reweight alone raises the mean belief,
+\begin{equation}\label{eq:disjump}
+\bar\lambda^{\widetilde S}_t-\bar\lambda^S_{t-}
+=\frac{\Cov_{S_{t-}}\!\bigl(\lambda,\,r(\cdot,x)^{1/\alpha}\bigr)}{\Exp_{S_{t-}}[r(\cdot,x)^{1/\alpha}]}\ \ge\ 0,
+\end{equation}
+strictly if $\Var_{S_{t-}}(\lambda)>0$; triggered switchers then relocate to the common post-disaster mode $\phi^*_t$. Call $\lambda(\phi^*_t)\ge\widehat{\bar\lambda}^{\mathrm{sw}}_t$, the mode weakly above the post-reweight switcher mean, the \emph{complacent-switcher condition}.
+
+\item \emph{(The priced fear factor inherits the pattern.)} Through the bridge \eqref{eq:spine}, the selection part of the calm drift of $U_t$ is non-positive,
+\begin{equation}\label{eq:Udrift}
+\frac{d\log U_t}{dt}=-\,\frac{\Exp_f\!\bigl[e^{\alpha J}g_t(J)^{\alpha-1}\,\Cov_{S_t}\!\bigl(\lambda,r(\cdot,J)^{1/\alpha}\bigr)\bigr]}{\Exp_f\!\bigl[e^{\alpha J}g_t(J)^{\alpha}\bigr]}\ \le\ 0,
+\end{equation}
+strictly if $\Var_{S_t}(\lambda)>0$; the calm switch flow adds a further non-positive term under monotone re-selection. At a disaster the \emph{reweight-only} state weakly raises $U$. Under the complacent-switcher condition---or its likelihood-ratio form---the subsequent relocation is also nonnegative, so the \emph{final} post-disaster $U_t$ weakly rises. That final inequality is strict if either the reweight is nondegenerate, $\Var_{S_{t-}}[(\lambda/\lstar)^{1/\alpha}]>0$, or positive model-changing relocation mass raises the transformed-intensity aggregate strictly; a cross-section whose members merely self-re-adopt gives a zero jump.
+
+\item \emph{(Scheduled recovery.)} The calm decay runs until the next disaster or the calm deadlines
+$\Delta^\star(\phi,\varepsilon)$ \eqref{eq:deadlineDef}, at which revisers re-select a held model that
+Internet Appendix Lemma~\ref{lem:commonpost} makes non-increasing on the disaster-free-since-adoption part of the switch set
+(or under the monotone-re-selection condition)---a predictable step, weakly downward there. By
+Internet Appendix Proposition~\ref{prop:sync} the deadlines are weakly ordered in $\varepsilon$ and differ wherever the
+deadline map is non-constant, so the steps are staggered across that part of the population. On the clean-record branch the individual date is $\Delta^\star(\phi,\varepsilon)$; a surviving positive-count record instead faces the record-dependent first passage $T_{\mathrm{calm}}(\phi,\mathcal R,\tau,\varepsilon)$. The aggregate recovery calendar is therefore a functional of the full record-resolved state $\Psi_t$, not of tolerance and held intensity alone.
+\end{enumerate}
+\end{proposition}
+
+\noindent This is the crash-versus-calm asymmetry in one place. In calm, fear erodes through a smooth selection drift and a finite-variation scheduled-revision flow, which may itself include predictable downward jumps at deadline atoms. At a disaster fear weakly rises under the stated association and relocation conditions, and rises strictly only under the nondegeneracy above.\footnote{The same identity holds for any bounded $h$: $d\langle h,S_t\rangle=-\frac1\alpha\Cov_{S_t}(\lambda,h)\,dt+\int_\Phi[h(\mathfrak m(\rho_t))-h(\phi)]\,\Phi^{\mathrm{sw}}(dt,d\phi)$. Atomless is not absolutely continuous, so the density form covers strictly less than the atomless case (Proposition~\ref{prop:selection}(ii)). Scheduled relief in (i) is Internet Appendix Proposition~\ref{prop:lawofmotion}, the calm mode of Lemma~\ref{lem:commonpost} falling within a calm spell. In (ii) the mode's intensity coordinate is non-decreasing in the disaster count (revealed preference, in the proof), and the switchers' contribution is computed under the post-reweight switcher measure---reweight then relocate, Definition~\ref{def:postdisaster}. In (iii) the switch-flow term is proportional to $\Exp_f[e^{\alpha J}g_t(J)^{\alpha-1}\!\int_\Phi(r(\phi^*_t,J)^{1/\alpha}-r(\phi,J)^{1/\alpha})\,\Phi^{\mathrm{sw}}_t(d\phi)]$, non-positive because $r(\phi^*_t,\cdot)\le r(\phi,\cdot)$ on the switch set; the complacent-switcher condition is stated for $\alpha\ge1$, in likelihood-ratio form for all $\alpha$. All signs are intensity-channel statements: in the joint size channel the calm selection sign requires a mark-by-mark covariance condition under the size integral, and the reweight-only jump sign requires positive cross-mark dependence of the likelihood-ratio roots (Internet Appendix).}
+
+\noindent The response is fast in (the instantaneous jump of (ii)) and slow out (the drift of (i),(iii) plus staggered
+deadline steps). In the decomposition of Proposition~\ref{prop:decomp}, the fast-in reweight \eqref{eq:disjump} and the smooth selection drift \eqref{eq:Udrift} are the reduced-state part $B_t(Y_t)$; the residual $\mathcal H_t(X_t)$ carries both a \emph{fast-in} record channel---the disaster-\emph{triggered} relocations, instantaneous at impact and adding to the upward jump under the complacent-switcher condition---and the staggered \emph{slow-out} (calm switch flow, deadline steps), each net of its $Y_t$-conditional mean (Proposition~H.1, the posterior setting relocation destinations). The Bayesian benchmark of Remark~\ref{rem:benchcond} reweights and drifts but has no deadlines and no triggers---it carries the fast-in and the smooth drift, not the staggered slow-out; a general cross-section-Markov closure can embed state-function switching; its content is that no residual remains relative to its complete state (Internet Appendix~\ref{app:bayes}). The item-by-item discussion is in Internet Appendix~\ref{app:crisis}.
+
+
+
+
+\medskip\noindent What the record does and does not price---fragility priced while forecasting no fundamental, the dissociation claimed in either channel, the failure of finite-dimensional reduction established under size disagreement---is discussed in Internet Appendix~\ref{sec:whathistory}.
+
+\subsection{From the theorem to an empirical test}\label{sec:totest}
+
+\noindent Existing option evidence establishes a priced tail that is time-varying, persistent, and path-related \citep{bollerslevTodorov2011,andersenFusariTodorov2015b,guyonLekeufack2023}---but not whether the state is Markov fear or carries surviving records in its transition law. The distinguishing test asks whether path-based record proxies forecast the forward-tail slope after a sufficiently rich control for the current option state.
+
+The ingredients are these. The theorem's object is the \emph{primitive risk-neutral endpoint forward intensity} $F^{\mathbb Q}_t(s)=\Exp^{\mathbb Q}_t[U_{t+s}]$; it is not itself an option price---a finite-maturity tail measure $\widehat U_t(\tau)$ is cumulative and carries discounting, diffusion, the mark law, and the valuation jump. The design is a \emph{prospective measurement blueprint}: outcome $\Delta_t := \widehat U_t(\tau_1)-\widehat U_t(\tau_0)$, $\tau_1>\tau_0$, with a maintained pricing map tying $\widehat U_t$ to the controlled first-arrival tranche (Corollary~\ref{cor:spread}; shortest tenor anchoring the spot object, cf.\ \citealp{andersenFusariTodorov2017}). $\Delta_t$ is a maturity difference of a \emph{cumulative} tail measure, not Theorem~\ref{prop:fwdterm}'s endpoint slope: the zero-loading null transfers under complete-state spanning alone, the deadline-\emph{sign} implication through the maintained map to the corollary's order. The null and the deadline sign hold \emph{under that map}, so the regression is a joint test of measurement, spanning, and specification---a nonzero loading rejects that system together with current-state closure, and never one of them alone---not a presently operational direct test of Theorem~\ref{prop:fwdterm}. The complementary structural prong---filtering the record-resolved state from the panel by a penalized surface fit under the pricing map \citep{andersenFusariTodorov2015sr}---is \emph{future work}: measurement equation, filter, penalties, identification, and inference are unspecified here.  The estimator mechanics---controls, clustering, and the wild-cluster inference---are collected in Internet Appendix~\ref{sec:quantv2}. \emph{Second}, attribution to testing rests on the two signs of Remark~\ref{rem:fwdsignature}: at a fixed spot state, greater deadline proximity predicts a more downward slope, and post-disaster dates differ from same-spot-tail dates in a direction set by time since the event. \emph{Finally}, the model's loading is state-dependent---the reset wedge changes sign across the fear cycle (Figure~\ref{fig:fwdfan}\,(Internet Appendix), panel B)---so a linear coefficient on time since disaster can vanish under the true model; a null is informative only under demonstrably rich spot controls.
+
+Two scope notes close the mapping. The quantitative exhibits of Section~\ref{sec:calibration} isolate the calm-conditional deadline channel; traded calendar spreads load on the combined deadline-and-trigger object under $\mathbb Q$, which the theorem covers and the exhibits do not separately quantify. The auxiliary level implication, the proxy hierarchy, and the panel implementation are Internet Appendix~\ref{sec:empdetails}. %==================================================================
+
+\section{The wedge and the option-tail evidence}\label{sec:calibration}
+%==================================================================
+\noindent Without demographic refresh the cross-section of Sections~\ref{sec:setup}--\ref{sec:prices} is transient rather than recurrent: posterior consistency drives an infinitely-lived investor's held model to the Kullback--Leibler point $\phi^\star$ and the head-count dispersion dies out---consumption-share dispersion as well under a retained-weight condition (Internet Appendix Remark~\ref{rem:concentration}). This section is a \emph{mechanism assessment and sensitivity analysis}, not an estimation of the belief-revision block and not a claim about representative population option-price magnitudes: each exercise below---the truth-containing generated-state baseline, the truth-excluding stress block, the turnover and locked-destination extensions, and the rare traded witness---is a separate economy with its own estimand, and no magnitude transfers across them. The primary exercise asks, in naturally generated states under a truth-containing menu with equal initial tree wealth, how frequently records matter, at which maturities, and by how much; a coarse-menu turnover economy is the upper-envelope stress exercise; a transparent log-utility specialization establishes that the state separation reaches genuinely traded claims; and a locked-destination extension reports the long-horizon regime. Each exercise is reported against its own population, sampling frame, and priced object---Internet Appendix Table~\ref{tab:exercisemap} is the map---and no single ``typical magnitude'' is claimed across them.
+
+
+
+\noindent Turnover enters only the stress and locked-destination exercises, through the primitive share-replacement law of Assumption~\ref{ass:olg} (Internet Appendix~\ref{app:olg}); the truth-containing baseline of Section~\ref{sec:mainbaseline} keeps its own menu, prior, tolerance law, and allocation, and is not calibrated to option moments.
+\smallskip
+\noindent Under that primitive the pricing kernel retains its fixed-population form over the living cross-section (Internet Appendix Proposition~\ref{prop:olgkernel}), while the held-model cross-section gains demographic mean reversion toward the newborn law at rate $\Omega$; the paper's calibration does not invoke the conditional stationary law (Internet Appendix Proposition~\ref{prop:stationary}).
+\smallskip
+\noindent The quantitative message turns on two properties of the simulated turnover-augmented cross-section. The \emph{dispersion} sustained over the reported horizon---and through Proposition~\ref{prop:crisis} the amplitude of the fear wave---is governed by the newborn joint law $\Pi$ and the turnover rate $\Omega$: more dispersed births leave more disagreement, and $\Omega$ sets how fast fresh cohorts replace the selected cross-section.\footnote{The newborn law governs birth models \emph{and} tolerances, the latter through the tolerance-dependent revision hazards.} Whether that cross-section is \emph{on average complacent}---the level statement carried to the option evidence below---is likewise a parameter condition on $\Pi_\phi$, not a consequence of the primitives.
+
+\smallskip\noindent Every reported magnitude is a finite-history, exercise-specific summary from a declared initial condition. Neither the event study nor the sixty-year ensemble is sampled from an invariant distribution, and the stationary result's contraction condition is not imposed here, so no exercise speaks to the turnover economy's long-run behavior.\footnote{The turnover exhibits below---the stress economy's transport, spikes, and half-lives---are computed from the common-prior initial condition under the turnover-augmented dynamics; the Section~\ref{sec:mainbaseline} baseline and the witness of Proposition~\ref{prop:logcollision} are fixed-population, as each names. The conditional stationary extension (Internet Appendix Proposition~\ref{prop:stationary}) holds under a deliberately conservative contraction condition, and no numerical result uses the stationary law.}
+
+\medskip\noindent Sensitivity to the belief block---newborn dispersion, turnover, menu coarseness---is in Internet Appendix~\ref{app:quant}.
+
+
+\subsection{The truth-containing baseline: typical generated states}\label{sec:mainbaseline}
+\noindent The paper's quantitative baseline is the truth-containing exercise of the replication package: the menu $\Lambda_5=\{0.5,1.7,3.0,5.0,8.0\}\%$ around $\lstar=3\%$, a common public prior centered at the physical rate (Gamma discretized and mean-tilted), a common initial held model, the exact two-sided test, a fixed population, equal initial tree wealth solved to Monte Carlo accuracy, and $480$ naturally generated states (histories sampled at years $30$, $45$, $60$). Every table is included from the package's generated files; the prose numbers are generated macros.
+
+\noindent The estimand, per state and horizon, is the log record effect
+$\Delta^{0}_{\tau}:=100\times\bigl(\log F^{0}_t(\tau)-\log F^{0,\mathrm{reset}}_t(\tau)\bigr)$: the actual state against the counterfactual with records and regime ages reset to zero.\footnote{This \emph{actual-minus-reset} convention is used by the code and the result registry throughout. A negative value means the surviving aged record \emph{lowers} forward fear relative to resetting it: the fresh reset makes the incumbent more durable.}
+
+\smallskip\noindent The headline is the maturity profile, and it is the signature of a \emph{duration} state rather than another spot factor: the record is usually dormant at the short end and becomes priced as the claim crosses a mass of revision deadlines. Across the $480$ generated states, the mean absolute calm-conditional log reset effect on the primitive forward fear factor rises from \qvMeanOne{} at one year to \qvMeanThree{} at three, \qvMeanFive{} at five, and \qvMeanTwelve{} at twelve (Table~\ref{tab:quantv2_baseline}), while its unconditional median is zero at every horizon.\footnote{The one-year row is a placebo, three and five the listed-horizon bridge, twelve the magnifying glass.}
+
+\smallskip\noindent The effect is episodic rather than typical. Active shares are \qvActiveOne{}, \qvActiveThree{}, \qvActiveFive{}, and \qvActiveTwelve{} across the four horizons, and the pooled means concentrate in that active minority.\footnote{The twelve-year active-state signed median is $\qvActMedTwelve\%$, magnitude \qvActMedAbsTwelve{}---negative under actual-minus-reset, so aged surviving records typically lower forward fear relative to the reset. Means vary by evaluation date (Table~\ref{tab:quantv2_bydate}); these are descriptive moments of finite histories, not stationary averages. The active states are economically active: shares barely move when the activity threshold rises from $10^{-8}$ to one percent ($47.7\%$ to $46.0\%$ at twelve years). The twelve-year mean is stable across five independent history seeds ($3.40\pm0.16$), with a history-clustered bootstrap interval of $[3.08,\,3.93]$ (Internet Appendix~\ref{sec:quantv2}).}
+
+\input{../content/tables/baseline_typical_states}
+
+\noindent Sensitivity of the twelve-year profile to the tolerance family---the load-bearing high-revision duration specification, labeled as such:
+\input{../content/tables/tolerance_sensitivity}
+
+
+
+Menu richness works two ways (Table~\ref{tab:quantv2_menu}): the binary stress menu is the upper envelope, while enrichment shrinks each revision and multiplies active margins---the dense nine-model menu carries the \emph{highest} active share with much smaller active medians.
+
+\smallskip\noindent The tolerance law is the load-bearing calibration choice, and its economic content is a distribution of model-revision horizons, not an annual test size. A tolerance $\varepsilon$ is a per-evaluation surprise threshold of the continuously monitored test, not an annual false-rejection rate, and it maps to the blank-record calm deadline $\Delta^{*}(\phi,\varepsilon)$, displayed here at $\lambda=\lstar=3\%$:
+\begin{center}\input{../content/tables/tolerance_deadlines}\end{center}
+
+\noindent Read at that held model, the baseline's law---one third of mass on $[1\%,12\%]$, two thirds on $[12\%,90\%]$---says that two thirds of investors revise a never-rejected model on horizons of roughly twelve to seventy-four years, while the remaining third revise essentially only at disasters.\footnote{The entries are conditional on $\lambda=3\%$: in the count-only channel $\Delta^{*}(\phi,\varepsilon)=m^{*}(\varepsilon)/\lambda$, so across the menu $\{0.5\%,\dots,8\%\}$ the same tolerances imply $0.375$ to $6$ times these values, the $[12\%,90\%]$ band spanning roughly $4.6$ to $442$ years.}
+
+\smallskip\noindent Realized spells are far shorter than that blank schedule. Completed adoption spells in the ensemble have median $12.3$ years, with $44\%$ closed by a disaster-fired test rather than by the calm deadline.\footnote{Interquartile range $6.4$--$17.1$; the censoring-corrected Kaplan--Meier median for the duration block is $12.6$ years. The correction assumes noninformative censoring, which endogenous adoption timing need not satisfy, so the quantiles are descriptive summaries of the realized panel. Completed spells are the population the estimand names; the all-types median, complacent long-holders included, is $16.7$ (Internet Appendix Table~\ref{tab:realizeddur}).} Decade-long holding is in the register of the lifetime, declining-weight experience effects \citet{malmendierNagel2011} document, and spells this long are the complacent long-holders the schedule prices.
+
+\smallskip\noindent Read as significance thresholds the wide family is not conventional, and the full-scale sensitivity is monotone in the implied durations: the conventional $[1\%,10\%]$ and $[1\%,12\%]$ families leave means of \qvTolConvTenMean{} and \qvTolConvTwelveMean{} with about one percent of states active, the moderate $[1\%,30\%]$ family delivers \qvTolModThirtyMean{} at a fifth active, and the wide baseline's equal-Pareto twin reproduces the baseline mean.\footnote{All four families, complete $480$-state design under equal Pareto weights, an allocation rule verified immaterial to these magnitudes (Internet Appendix Table~\ref{tab:quantv2_tol}).} The baseline is therefore a predeclared \emph{high-revision specification}, and the sensitivity's content is that the distribution of model-holding durations is the empirical primitive governing the mechanism's magnitude; disciplining those durations against observed revision frequencies is the declared next stage.
+
+\smallskip\noindent Records add little to long-horizon \emph{levels} once the complete current reduced state $Y_t=(S_t,\rho_t)$ is controlled, and materially more to maturity \emph{slopes}: cross-fitted out-of-sample $R^2$ for the twelve-year level is $0.960$ under the current state and $0.961$ with records, against slope increments of $0.160$, $0.149$, and $0.069$ (Table~\ref{tab:quantv2_regression})---the model-internal counterpart of the maturity-profile diagnostic.
+
+\input{../content/tables/model_internal_regressions}
+
+\subsection{The coarse-menu stress specification}\label{sec:numbers}
+
+\noindent The binary $\{1\%,6\%\}$ economy below is the paper's \emph{stress and theorem specification}---truth deliberately excluded, the coarse-menu ceiling of the baseline's menu table---used for the transparent theorem exhibits and the upper-envelope magnitudes, not as the typical calibration. \noindent We discipline the physical and preference parameters with the macro-disaster evidence and hold
+them fixed throughout; the belief block $(\Pi,\Phi)$ is not separately observed, since disaggregated disagreement data on the disaster intensity priced into options do not exist---though firm-level surveys of subjective \emph{macroeconomic} disaster beliefs document wide dispersion and repeated revision \citep{menkhoff2025}---motivation for the mechanism's ingredients, not evidence on the literal option-relevant menu or tolerance law. We use it two complementary ways. The comparative
+statics below \emph{vary} the belief dispersion to trace the mechanism, using the option numbers only as a
+reference, not as inputs. The calibration of Section~\ref{sec:optiontail} instead \emph{pins} the belief block to two stylized option-tail targets---a consistency check that one mechanism, its parameters in economically distinct primary roles, can span the option-tail evidence; not a fit, not an out-of-sample prediction, and not identification. The falsifiable content is the residual restriction of Theorem~\ref{prop:fwdterm}, which the calibration neither presupposes nor exhausts. No survey data enter.
+
+\noindent The specification's parameter table, Jensen level identity, and full robustness battery are Internet Appendix~\ref{sec:stressspec}; the stress economy's theorem exhibits (Figure~\ref{fig:fwdslope}, the witness) remain here.
+
+\subsection{The primitive disaster tail against option-tail estimates}\label{sec:optiontail}
+
+The closed-form objects above line up with the risk-neutral disaster intensities that three model-free option-tail literatures extract, each under its own maintained mapping from equity returns to consumption disasters. Those extracted intensities are external numerical benchmarks for the primitive compensator; they are not index-put prices the calibrated economy reproduces, and no belief process is estimated.
+
+\smallskip\noindent We hold the physical block at its macro-disaster calibration (Table~\ref{tab:params}), which delivers the representative-agent benchmark $U^{\mathrm{RA}}=\lstar\Exp_f[e^{\alpha J}]=0.085$/yr in closed form, and choose the belief block---newborn dispersion and disaster-trigger mass---to place the fear multiplier inside two stylized ranges drawn from those estimates.\footnote{The crisis jump is matched inside the documented band, and the calm moderation $\kappa_t<1$ in deep calm, though not at the literature's point level (first row). The post-crisis half-life, generated by the deadline and turnover blocks, is an \emph{achieved} moment.}
+
+\smallskip\noindent Matching the level and crisis facts places the economy in an empirically relevant region; only the forward-record residual of Section~\ref{sec:totest} bears on the mechanism, and it delivers less than identification. Under the maintained pricing-map, spanning, proxy-relevance, and functional-form conditions it rejects closure on the controlled current-belief state, and attributing that rejection to lazy revision rests on the joint deadline and trigger restrictions, which do not exclude semi-Markov alternatives.
+
+\begin{figure}[t!]
+\centering
+\includegraphics[width=0.9\textwidth]{fig_fwdslope}
+\caption{\textbf{Mechanism stress witness (off-support intervention).} \textbf{Two complete states, one reduced state (Theorem~\ref{prop:fwdterm}(iii); records and regime ages reset in the Fresh intervention).} At $t^*=44$ along a realized disaster record, the realized state and an \emph{off-support reset intervention} (records and clocks reset, all else fixed) share the held-model cross-section $S_{t^*}$, hence the spot tail $U_{t^*}$, and differ only in their record-and-age survival state: \emph{aged} is the state the realized history delivers, its records and regime ages as the path left them; \emph{fresh} resets every since-adoption record and regime age at $t^*$. Left: the calm-conditional forward tail $F^{\,0}_t(s):=\Exp[U_{t+s}\mid\mathcal F_t,\ \text{no disaster in }(t,t+s]]$, normalized by the common level; conditional on no disaster both curves are deterministic transports of the model laws, not simulations. Right: the relative wedge in the unified actual-minus-reset direction, $(F^{0,\mathrm{Aged}}_{t}-F^{0,\mathrm{Fresh}}_{t})/F^{0,\mathrm{Fresh}}_{t}$, in percent of the \emph{Fresh} level---zero at the origin and accumulating with maturity as the aged state's calm deadlines arrive, the aged forward sitting $30.1\%$ \emph{below} the Fresh level at twelve years, at the calibrated belief block of Section~\ref{sec:optiontail}---a realized one-disaster history with fearful share $S^{hi}_{t^*}=0.27$, the replication package's declared protocol. This is a matched-state record contrast at fixed $Y_t$. It illustrates the coordinate the reduced state omits; it is not the population projection residual $F_t-\Exp[F_t\mid Y_t]$ under the induced equilibrium law (Proposition~\ref{prop:decomp}).}\label{fig:fwdslope}
+\end{figure}
+
+
+\smallskip\noindent\emph{What the comparison is, and is not.} The table confronts the \emph{primitive} risk-neutral disaster compensator---the object the model prices exactly---against intensities the option literature extracts under its own maintained mappings. A traded index put does not pay on that object: it pays on the equity jump $e^{-\ell x}\psi^{D}_t(x)$, so index-put levels, the crash condition, and the quantitative wedges are leverage dependent, while the primitive arrival-curve theorems are leverage invariant.\footnote{See Remark~\ref{rem:puts} and Propositions~\ref{prop:claims} and~\ref{prop:levered}; the leverage-invariant results are the record channels of Theorem~\ref{prop:fwdterm} and the inversion of Proposition~\ref{prop:inversion}. At this calibration the unlevered valuation jump sits far above the crash threshold---the income-effect artifact of power utility, the same class as the safe-rate level---so the empirically relevant traded index is levered ($\ell=3$, where $\psi^{D}=1.08$ falls below Proposition~\ref{prop:levered}(ii)'s threshold; the jump-ratio arithmetic is in Internet Appendix~\ref{sec:stressspec}).}
+
+\smallskip\noindent The witness below nevertheless prices the \emph{unlevered log-utility} tree deliberately. Exactness of the collision is the point, and log utility \emph{closes the valuation channel}---$v\equiv1/\delta$ and $\psi_t\equiv1$---so the traded separation comes from the future intensity path and never from the contemporaneous price--dividend ratio.\footnote{The record's higher-order option loading and the traded zero-at-origin expansion are in Internet Appendix Proposition~\ref{prop:putexpansion}. Earlier drafts' put-level exhibits on the binary stress menu are withdrawn, the replication component that generated them being superseded; the traded evidence is the witness below.}
+
+\noindent The stress calibration's construction detail is collected in Internet Appendix~\ref{sec:quantv2}.
+
+\begin{proposition}[Traded collision under log utility---concise statement]\label{prop:logcollision}
+There exist two positive-probability histories, generated from Definition~1's common prior-mode initialization---log utility, the unlevered tree, fixed population, eight equal-mass tolerance types on $[0.083,0.091]$---that reach the same current reduced state and carry \emph{identical} spot-normalized fixed-moneyness European option prices at every maturity $T\le3$, path by path. The complete cylinder specification, at-event $p$-values, deadline arithmetic, and proof are Internet Appendix Proposition~\ref{prop:logcollisionfull}.
+\end{proposition}
+\noindent The longer differences for this pair are \emph{measured}, not proved: Table~\ref{tab:tradedwitness} estimates the five-year and $3\!\to\!12$ forward-start gaps by common-random-number Monte Carlo with confidence intervals. Strict payoff-level separation is a theorem for a \emph{nearby coupled pair}---the state-dependent thinning construction of the Internet Appendix proves a strictly larger normalized forward-start put there, at the cost of moving the separation beyond the listed-maturity geometry. The engine detail and per-maturity construction are Internet Appendix~\ref{sec:quantv2}.
+
+\begin{table}[t]\centering
+\caption{\textbf{The reachable traded witness (package-generated).} One- and three-year normalized quotes are identical \emph{path by path} (the proposition); five-year and forward-start rows are Monte Carlo estimates on common random numbers, every $95\%$ interval excluding zero; grid and seed stability in the replication package. Basis points of the current index; relative differences in percent.}\label{tab:tradedwitness}
+\input{../content/tables/traded_benchmark}
+\end{table}
+
+
+\noindent The division of labor is explicit: the proposition \emph{proves} exact short equality and \emph{reports} measured longer-price separation with intervals; the coupled variant \emph{proves} strict payoff separation for a nearby beyond-listed construction.
+
+\begin{remark}[A fully coupled variant]\label{rem:couplingpair}
+A variant pair with the deadlines eleven years out---one early rejected disaster against one unsurprising held one---admits a complete payoff-level \emph{proof} of strict forward-start separation by a state-dependent thinning coupling, at the cost of pushing the separation beyond listed maturities; Internet Appendix~\ref{sec:couplingpair} states and proves it.
+\end{remark}
+
+
+\noindent The block below reports the collision at the calibrated illustration: the two events are the proposition's positive-probability disaster-time cylinders, all disaster histories are simulated under $\mathbb Q$ by bounded-intensity thinning, and the two events' states are priced on common random numbers.
+
+Together these results provide a payoff-level state-separation witness: \emph{exactly zero} difference on the short-dated current-option block---every spot-normalized maturity through three years---with statistically resolved separation at five years and on the forward-starts in this constructed pair. The long-horizon gap cannot be residue already visible in the short surface, because the short surfaces coincide analytically.\footnote{Short-block equality is a theorem; all disaster counts are included, the mark law is the corrected one, and the forward difference is the single simulated object.}
+
+\smallskip\noindent The short end prices the \emph{quantity} of current fear; at this witness the five- and twelve-year maturities cross different amounts of the effective surrender schedule. The early-history economy reaches its rejection boundary four years out---inside a listed maturity---and its priced intensity falls, while the late-history economy stays on its incumbent fear beyond twelve years, so on this single log-utility state pair---a stress witness, not a population average---five-year protection is \qvWFiveNinetyRel{} dearer in the late-history economy and the three-to-twelve forward-start \qvWFwdThreeTwelveRel.
+
+\smallskip\noindent The record is in this sense a measure of belief \emph{fragility}: given the current model and the record under which it has survived, the probability and timing of its future abandonment. The effect is horizon-\emph{localized}---a concentration of revision deadlines around horizon $h$ moves claims whose exposure crosses $h$, not the term structure generically.\footnote{The specialization is deliberately transparent: log utility, fixed population, unlevered tree, common size law. The exact statement is the short-end equality; the measured differences in the table are Monte Carlo estimates with their intervals---stress witnesses on a $10^{-7}$-probability pair, not typical magnitudes and not theorem constants---and the fully proved coupling variant is Internet Appendix~\ref{sec:couplingpair}.}
+
+\smallskip\noindent The listed-horizon content is the witness's: exact collision through the listed three-year tenor, measured separation at five (Table~\ref{tab:tradedwitness}). The pinned block is a \emph{different exercise}---the coarse-menu CRRA ($\alpha=3.5$) turnover stress economy, not the witness: the binary menu $\{0.01,0.06\}$, a newborn law $90\%$ complacent, and tolerances on a two-block grid on $(0.01,0.90)$ with a third of the mass below $0.12$---the disaster-trigger dial. Along realized disaster records the transport reaches crisis spikes $U_t/\lstar\approx4.5$--$4.8$, $\kappa_t$ dipping to $0.53$--$0.63$ in deep calm. The intensity rows of Table~\ref{tab:optiontail}\,(Internet Appendix) are closed-form implications of $U_t=U^{\mathrm{RA}}\kappa_t$ \eqref{eq:bridge} and the finite-menu reduction (Corollary~\ref{cor:intensity}); the premium rows are \emph{structural} consequences---the dominance of the
+disaster over the diffusive premium and the loading of the premium on $U_t$ rather than $\sigma$---involving $\psi_t$, a Feynman--Kac functional of the record-resolved state (Proposition~\ref{prop:pdratio}), and following from its qualitative behavior, as the row notes record.
+
+The three anchors map onto the primitive fear factor at the compensator level; the mapping, and its conditional-identification caveat---the empirical tail factors are extracted from equity returns, which add the valuation-jump pushforward, so identification is conditional on that maintained extraction or on controlling the valuation-jump channel---are collected in Internet Appendix~\ref{app:benchmarks}.
+
+
+
+\noindent Two rows are structural rather than calibrated. The diffusive premium is mechanically negligible next to the disaster component. And with the rest of the state fixed, the disaster premium loads on $U_t$ while the diffusive premium is constant, so diffusive volatility carries an exact zero loading---the \citet{andersenFusariTodorov2015} separation as a structural benchmark, not a fitted claim.\footnote{A reduced-form forecasting relation additionally requires the other state components, $\psi_t$ among them, not to offset that loading; the caveats and the $\psi_t$ channel are in Internet Appendix~\ref{sec:stressspec}.} The crisis jump and the calm moderation are the calibrated targets---the jump matched inside the documented band, the moderation matched in deep calm though not at the literature's point level---and the post-crisis half-life is an \emph{achieved} moment: its persistence is generated by the revision architecture (selection drift, demographic pull, and the staggered deadline flow once the public mode has returned to the complacent point), not by a free relaxation-rate parameter, with the channel decomposition in Internet Appendix~\ref{sec:stressspec}. All are stylized: published estimates vary with sample and method, so we match orders of magnitude, not point values.
+
+\noindent This is a disciplined confrontation, not a structural estimation: we show that the closed-form fear factor is consistent with the published model-free moments, not that the belief process is identified by them. The one feature the belief block cannot repair is the safe rate---the standard risk-free-rate artifact of power utility at $\alpha=3.5$, in level and in realized volatility alike, for which one standard remedy is recursive utility, other preference or endowment modifications lying outside this paper; the quantification is Internet Appendix~\ref{sec:stressspec}.
+
+\noindent What power utility buys is collected as a remark in Internet Appendix~\ref{app:prices}: under CRRA the valuation jump $\psi_t$ may depend on the record but does not enter the kernel's disaster jump ratio; under recursive utility that exclusion need not survive, since continuation-value ratios enter the kernel---whether records then move the instantaneous tail is a question for a new aggregation theorem, not settled here (Internet Appendix Remark~\ref{rem:pu})---and on that account the level--slope split of the empirical design is CRRA-specific.
+
+\noindent \citet{gormsenJensen2025}'s procyclical \emph{physical} tail is compatible with the countercyclical priced tail: the return tail also moves with the valuation jump, its cyclicality not solved here (Internet Appendix~\ref{app:quant}).
+
+\subsection{The forward slope across records}\label{sec:fwdfan}
+
+\noindent The theorem's forward content, so far carried by a constructed pair, is here reported across records the calibrated economy generates along realized histories---the cycle of this section, not the locked-destination invariant law (Internet Appendix~\ref{app:quant}). We simulate $150$ such sixty-year histories---disasters at the physical rate, the rule, selection, turnover---evaluated at $t^*\in\{20,40,60\}$ along each, the $450$-state ensemble of the declared protocol (Internet Appendix~\ref{app:quant}).\footnote{This ensemble enters newborns at the \emph{current public mode}, a state-dependent entry rule. It is therefore a distinct demographic law from the fixed newborn law of Assumption~\ref{ass:olg}, which the structural turnover results use; the two carry different drift and deadline distributions, and no magnitude transfers between them.} It reads the calm-conditional forward tail $F^{\,0}_{t^*}(s)/U_{t^*}$ against a reset-record counterfactual (an \emph{off-support intervention}) holding held models, shares, tolerances, and the public posterior fixed and resetting only the records and regime ages, $(\mathcal R^i,\tau^i)\mapsto(\varnothing,0)$. The sharpest near-match \emph{approximates} the theorem's pair---the fearful shares sit $0.005$ apart rather than equal and the posteriors are unmatched, so reduced-state differences contribute alongside the records; the within-history reset comparison is the clean record isolation. Internet Appendix~\ref{app:quant} reports the band cross-section pair and the matched-pair slope-gap distribution.
+
+
+
+\noindent The typical magnitude is smaller. The record wedge---$[F^{\mathrm{actual}}-F^{\mathrm{reset}}]/F^{\mathrm{reset}}$ at twelve years, the unified direction---concentrates within a few percent across sampled histories: median $-1.2$ in deep calm, smaller in magnitude after recent disasters (median $-0.8$, positive on a handful of states); the $-30.1$ of Figure~\ref{fig:fwdslope}(B) is a selected realized history at the stress calibration's transient band---a ceiling, not a typical magnitude. The opposite-signed post-disaster wedges are timing: synchronized reset clocks deliver their first wave after the mode has relaxed to the complacent point; realized clocks spend part of theirs where re-selection returns the fearful model---the opposition that leaves the unconditional slope unsigned (Internet Appendix~\ref{app:crisis}).
+
+\noindent What the record organizes is the residual. After disasters, adding time since the last disaster to the fearful-share regression raises the model-implied twelve-year-slope $R^2$ from $0.20$ to $0.37$ within each pre-specified region. The record vintage enters at $-0.43$ percentage points per year, a $4.3$-point interquartile effect at fixed $S^{hi}$, in the deadline-flow direction of Remark~\ref{rem:fwdsignature}. In deep calm the slope is nearly invariant to the spot share, with an $R^2$ of $0.01$, and the record wedge concentrates at its $-1.2$ percent median: the surviving record lowers the forward.\footnote{Cross-history comparisons hold the fearful share fixed but not $\rho_t$, so their increments are record-and-posterior content; the within-history reset holds $\rho_t$ fixed.} A linear $S^{hi}$ control does not absorb every $S^{hi}$-measurable conditional mean, so the increments are read jointly with that functional-form restriction; the matched-state constructions, not these regressions, carry the insufficiency weight (per-state output and seed stability in the replication package). On the maturity slope the model-internal regressions (Section~\ref{sec:mainbaseline}) carry the message: the reduced state near-saturates the twelve-year \emph{level}, record features pricing the \emph{slopes}---and no single record-independent clock reproduces the model's held-intensity-dependent deadlines and disaster-triggered re-anchoring jointly (Theorem~\ref{prop:fwdterm}, Proposition~\ref{prop:clock}).
+
+%==================================================================
+\section{Relation to the literature}\label{sec:literature}
+%==================================================================
+
+\noindent Where rare-disaster asset pricing moves the priced tail by varying the disaster process itself \citep{wachter2013,gabaix2012,seoWachter2019}, against the fixed-law benchmark of \citet{barro2006}, here the physical law is fixed and the priced tail moves through a heterogeneous, lazily revising cross-section alone. The level it moves is shared territory. Dispersion alone \emph{lowers the priced tail} for $\alpha>1$, because a power mean of order below one sits under the arithmetic mean: the aggregation bias of \citet{jouiniNapp2007}, there a pessimism discount on the endowment, here a priced tail \emph{below} the average intensity belief. The far-tail gap, the investor-fears wedge, and the unspanned tail factor \citep{backusChernovMartin2011,bollerslevTodorov2011,andersenFusariTodorov2015} sit at this front of the curve. The engine that moves shares---disasters paying the fearful at a stroke, calm paying the complacent slowly---is the market-selection mechanism of \citet{blumeEasley2006} and \citet{koganRossWangWesterfield2006}. \citet{chenJoslinTran2012} price a given cross-section of disaster beliefs, and \citet{buraschiJiltsov2006} the option-market impact of heterogeneous beliefs; we endogenize the cross-section's revision and ask why identical current cross-sections can carry different forward prices. What the field has measured sits on the shared side of the line (Internet Appendix Table~\ref{tab:surface}); the level's one directional prediction is a \emph{conditionally} countercyclical inverted intensity $\lstar\kappa_t$---under monotone re-selection in calm and the complacent-switcher condition at impact, and the procyclical \emph{physical} tail of \citet{gormsenJensen2025} is posed against it---the physical return tail runs through the endogenous valuation jump, whose cyclicality this calibration does not settle---in Internet Appendix~\ref{app:quant}.
+
+\noindent A large literature lets rare events and slow learning generate \emph{persistent} belief-driven dynamics \citep{collinDufresneJohannesLochstoer2016,wachterZhu2025,ghaderiKilicSeo2022,kozlowskiVeldkampVenkateswaran2020,seoWachter2019}. The closest rare-disaster-learning neighbor is \citet{wachterZhu2025}: the full Bayesian posterior over disaster risk is the Markov pricing state. Hierarchical crash learning \citep{vanBinsbergenHuaPeetersWachter2025} and broad nonlinear filtering \citep{dewBeckerGiglioMolavi2025} likewise close on their complete posterior or filter. In each case, two markets sharing that complete state share their forward surfaces. Here the current local-law state $Y_t=(S_t,\rho_t)$ prices the primitive spot object but does not close continuation: the record-resolved cross-section $\Psi_t$ remains necessary. The novelty is therefore not generic persistence, but exact same-$Y_t$ continuation separation generated by hard held-model tests and since-adoption records.
+
+\noindent Against non-Bayesian revision the division of labor is exact. The rule is \citet{ortoleva2012}'s (see also \citealt{menziesZizzo2009,choKasa2015}). The companion paper \citep{teguiaEBH} studies the decision rule alone: the individual record-resolved state and the endogenous hazard of abandoning a held model. This paper studies the rule's \emph{market incidence}---risk sharing aggregates current held models into the primitive spot disaster law while surviving records govern its continuation---and owns the equilibrium factorization, the reachable market-level nonclosure, the forward decomposition and surrender inversion, the traded implications, and the quantitative maturity profile. Models of costly attention and infrequent adjustment \citep{abelEberlyPanageas2013,bacchettaVanWincoop2010} also carry a time-since-action coordinate, and Bayesian online change-point updating \citep{adamsMacKay2007} carries a run-length posterior---a \emph{Bayesian} history-bearing state; what testing adds beyond both is a \emph{hard} held model, model-dependent calm deadlines---shorter for more fearful models---and record-triggered re-selection signed by its destination and arriving with the share reweight: content neither supplies and the data can check. And where memory determines beliefs and prices \citep{malmendierNagel2011,nagelXu2022,bordaloGennaioliShleifer2020}, the remembered past moves the \emph{current predictive belief}, so memory and the forecast move together; here two \emph{matched cross-sections} share the market-wide spot objects---the primitive spot compensator, fear factor, risk-neutral size law, and short rate---and two investors a held predictive law, differing only in records and expected revision times: market memory that prices without predicting fundamentals. Price-extrapolation, robust learning, and eroding confidence \citep{bastianelloFontanier2026,hansenSargent2010,lanzani2025} each move a current belief object that remains sufficient.
+
+%==================================================================
+\section{Conclusion}\label{sec:conclusion}
+%==================================================================
+\noindent The spot disaster tail recovers a consumption-share-weighted belief aggregate, not the physical disaster law. That aggregate is not the complete pricing state.
+
+\noindent The kernel prices the \emph{power} mean of beliefs. A cross-section correct on average therefore underprices the primitive risk-neutral tail in calm, and reprices it upward in coordinated jumps when a disaster proves the fearful right.\footnote{Under the conditions those results carry: $\alpha>1$ and a fixed-mean comparison for the strict calm discount, dispersion for a strict reweight-only jump, and the complacent-switcher condition once relocation is included (Propositions~\ref{prop:fear},~\ref{prop:crisis}). The turnover extension's stationary result is conditional and unused in the calibration.}
+
+\noindent Because a held belief is not a sufficient statistic for its own revision, records move \emph{expected future} compensators even though the spot compensator carries no record residual given $S_t$. The primitive forward curve---and instrument prices through the maintained pricing map---depends on the records under which current beliefs have survived.\footnote{Index-option \emph{values} may carry records through the valuation channel. In the model, record proxies forecast the forward surface after the contemporaneous option state is controlled for---a residual that vanishes for any benchmark whose complete maintained state those controls span (Proposition~\ref{prop:decomp}), with Remark~\ref{rem:fwdsignature}'s two signs for attribution.}
+
+\noindent The primitive spot tail prices current fear; in the binary calm regime the primitive forward curve reveals its effective surrender schedule. Three implications follow. \emph{First}, a fixed physical disaster law can generate a time-varying priced tail through belief aggregation alone. \emph{Second}, two economies can share the primitive spot disaster intensity and still price forward tails differently; under CRRA their current index-option prices may already differ through the valuation channel. \emph{Third}, the primitive term structure can reveal the effective surrender schedule of current beliefs, not only their current level.
+
+\noindent The quantitative exercise establishes when the channel is active and how it loads across maturities. It does not estimate the tolerance law, and it does not identify lazy testing from option data alone.
+
+\noindent The limitations are explicit. CRRA fixes the safe-rate \emph{level} at the class's high-$\alpha$ artifact while the belief cycle moves it. The level--slope separation is power-utility specific, the disaster-dynamics signs need a flagged positive-association condition, and the belief block is calibrated to option-tail moments rather than estimated.\footnote{The primitive disaster law and short rate carry no record residual given the reduced state, though valuation \emph{levels} can through $v(X_t)$. Surveyed disaster beliefs show the mechanism's dispersion and revision \citep{menkhoff2025}.}
+
+\noindent The empirical implication is conditional. After a rich control for the current option state, record proxies should forecast the disaster-tail slope; a nonzero loading rejects the maintained map, spanning, and sufficiency \emph{jointly}, and the deadline and trigger restrictions distinguish testing from record-independent clocks, not from unrestricted semi-Markov alternatives (Section~\ref{sec:totest}).
+
+\noindent What the wedge between the option surface and the macroeconomic record measures, throughout, is not a mismeasurement of either, but the price of disaster fear.
+
+%==================================================================\endgroup
+

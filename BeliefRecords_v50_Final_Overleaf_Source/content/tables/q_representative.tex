@@ -1,0 +1,14 @@
+\begin{table}[t]\centering
+\caption{The record-reset effect under $\mathbb Q$: the stratified twenty-four-state run ($150$ paths per state). ``mean $|\Delta^{\mathbb Q}|$'' is the mean absolute risk-neutral reset effect (log \%); ``active'' the share of states with $|\hat\Delta^{\mathbb Q}|>1.96\,\mathrm{se}$; ``Q1--Q3'' the quartile range of the \emph{signed} $\Delta^{\mathbb Q}$; ``mean $|\Delta^{0}|$'' the physical calm-conditional effect on the same states; ``corr'' the correlation of the signed effects, $\mathrm{corr}(\Delta^{\mathbb Q},\Delta^{0})$. The estimand is the undiscounted point-forward fear factor: $\Delta^{\mathbb Q}_h(X):=100\log\bigl(E^{\mathbb Q}_{X}[U(X_h)]/E^{\mathbb Q}_{\mathrm R X}[U(X_h)]\bigr)$, the pair simulated under the risk-neutral state dynamics (arrivals at intensity $U$, within-window disasters and triggered revisions included; no discount factor and no survival indicator enter), against the physical calm-conditional $\Delta^{0}$ on the same states, so the comparison spans measure and conditioning. With per-state Monte-Carlo s.e. averaging $0.59$ at twelve years, $E|\hat\Delta|\gtrsim0.47$ points under a zero effect: absolute-value means are noise-floored near zero, and short-horizon rows are read descriptively.}
+\label{tab:qrep}
+\begin{tabular}{lcccccc}
+\toprule
+Horizon & mean $|\Delta^{\mathbb Q}|$ & active & Q1--Q3 & mean $|\Delta^{0}|$ (same states) & corr\\
+\midrule
+1y & 0.45\% & 25\% & $[-0.18,\,0.00]$ & 0.04\% & 0.80\\
+3y & 1.11\% & 58\% & $[-1.59,\,-0.04]$ & 0.32\% & 0.71\\
+5y & 1.64\% & 79\% & $[-1.84,\,-0.30]$ & 0.51\% & 0.54\\
+12y & 3.45\% & 100\% & $[-4.45,\,-2.05]$ & 1.86\% & 0.19\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,175 @@
+\begin{thebibliography}{}
+\interlinepenalty=0\clubpenalty=0\widowpenalty=0\itemsep=0pt\parsep=0pt\parskip=0pt\sloppy\emergencystretch=3em
+
+\bibitem[Ait-Sahalia and Jacod(2009)]{aitSahaliaJacod2009}
+A{\"i}t-Sahalia, Yacine, and Jean Jacod, 2009, Testing for jumps in a discretely observed process, \emph{The Annals of Statistics} 37, 184--222.
+
+\bibitem[Anscombe(1954)]{anscombe1954}
+Anscombe, F. J., 1954, Fixed-Sample-Size analysis of sequential observations, \emph{Biometrics} 10, 89--100.
+
+\bibitem[Armitage et~al.(1969)Armitage, McPherson, and Rowe]{armitageMcPhersonRowe1969}
+Armitage, Peter, C. K. McPherson, and B. C. Rowe, 1969, Repeated significance tests on accumulating data, \emph{Journal of the Royal Statistical Society. Series A (General)} 132, 235--244.
+
+\bibitem[Barro and Jin(2011)]{barroJin2011}
+Barro, Robert J., and Tao Jin, 2011, On the size distribution of macroeconomic disasters, \emph{Econometrica} 79, 1567--1589.
+
+\bibitem[Barro and Ursua(2008)]{barroUrsua2008}
+Barro, Robert J., and Jos{\'e} F. Urs{\'u}a, 2008, Macroeconomic crises since 1870, \emph{Brookings Papers on Economic Activity} 2008, 255--335.
+
+\bibitem[Basu(2019)]{basu2019}
+Basu, Pathikrit, 2019, Bayesian updating rules and AGM belief revision, \emph{Journal of Economic Theory} 179, 455--475.
+
+\bibitem[Benaim et~al.(2015)Benaim, Le Borgne, Malrieu, and Zitt]{benaimLeBorgneMalrieuZitt2015}
+Bena{\"i}m, Michel, St{\'e}phane Le Borgne, Florent Malrieu, and Pierre-Andr{\'e} Zitt, 2015, Qualitative properties of certain piecewise deterministic Markov processes, \emph{Annales de l'Institut Henri Poincar{\'e}, Probabilit{\'e}s et Statistiques} 51, 1040--1075.
+
+\bibitem[Blackwell and Dubins(1962)]{blackwellDubins1962}
+Blackwell, David, and Lester Dubins, 1962, Merging of opinions with increasing information, \emph{Annals of Mathematical Statistics} 33, 882--886.
+
+\bibitem[Blanchard(1985)]{blanchard1985}
+Blanchard, Olivier J., 1985, Debt, deficits, and finite horizons, \emph{Journal of Political Economy} 93, 223--247.
+
+\bibitem[Breeden and Litzenberger(1978)]{breedenLitzenberger1978}
+Breeden, Douglas T., and Robert H. Litzenberger, 1978, Prices of state-Contingent claims implicit in option prices, \emph{Journal of Business} 51, 621--651.
+
+\bibitem[Campbell(2018)]{campbell2018}
+Campbell, John Y., 2018, \emph{Financial Decisions and Markets: A Course in Asset Pricing} (Princeton University Press, Princeton, NJ).
+
+\bibitem[Carr and Wu(2003)]{carrWu2003}
+Carr, Peter, and Liuren Wu, 2003, What type of process underlies options? A simple robust test, \emph{Journal of Finance} 58, 2581--2610.
+
+\bibitem[Chen et~al.(2024)Chen, Dou, and Kogan]{chenDouKogan2024}
+Chen, Hui, Winston Wei Dou, and Leonid Kogan, 2024, Measuring the ``dark matter'' in asset pricing models, \emph{Journal of Finance} 79, 843--902.
+
+\bibitem[Cho and Kasa(2008)]{choKasa2008}
+Cho, In-Koo, and Kenneth Kasa, 2008, Learning dynamics and endogenous currency crises, \emph{Macroeconomic Dynamics} 12, 257--285.
+
+\bibitem[Costa and Dufour(2008)]{costaDufour2008}
+Costa, Oswaldo L. V., and Fran{\c c}ois Dufour, 2008, Stability and ergodicity of piecewise deterministic Markov processes, \emph{SIAM Journal on Control and Optimization} 47, 1053--1077.
+
+\bibitem[Cover and Thomas(2006)]{coverThomas2006}
+Cover, Thomas M., and Joy A. Thomas, 2006, \emph{Elements of Information Theory} (Wiley-Interscience, Hoboken, NJ).
+
+\bibitem[Davis(1984)]{davis1984}
+Davis, M. H. A., 1984, Piecewise-Deterministic Markov processes: A general class of non-Diffusion stochastic models, \emph{Journal of the Royal Statistical Society, Series B} 46, 353--388.
+
+\bibitem[Davis(1993)]{davis1993}
+Davis, Mark H. A., 1993, \emph{Markov Models and Optimization} (Chapman \& Hall, London).
+
+\bibitem[Dembo and Zeitouni(1998)]{dembo1998}
+Dembo, Amir, and Ofer Zeitouni, 1998, \emph{Large Deviations Techniques and Applications} (Springer, New York).
+
+\bibitem[Epstein and Schneider(2007)]{epsteinSchneider2007}
+Epstein, Larry G., and Martin Schneider, 2007, Learning under ambiguity, \emph{Review of Economic Studies} 74, 1275--1303.
+
+\bibitem[Garleanu and Panageas(2015)]{garleanuPanageas2015}
+G{\^a}rleanu, Nicolae, and Stavros Panageas, 2015, Young, old, conservative, and bold: the implications of heterogeneity and finite lives for asset pricing, \emph{Journal of Political Economy} 123, 670--685.
+
+\bibitem[Hairer et~al.(2011)Hairer, Mattingly, and Scheutzow]{hairerMattinglyScheutzow2011}
+Hairer, Martin, Jonathan C. Mattingly, and Michael Scheutzow, 2011, Asymptotic coupling and a general form of Harris' theorem with applications to stochastic delay equations, \emph{Probability Theory and Related Fields} 149, 223--259.
+
+\bibitem[Hara et~al.(2026)Hara, Mukerji, Riedel, and Tallon]{haraMukerjiRiedelTallon2026}
+Hara, Chiaki, Sujoy Mukerji, Frank Riedel, and Jean-Marc Tallon, 2026, Sharing model uncertainty, \emph{American Economic Journal: Microeconomics} 18, 313--347.
+
+\bibitem[Hartman and Wintner(1941)]{hartmanWintner1941}
+Hartman, Philip, and Aurel Wintner, 1941, On the law of the iterated logarithm, \emph{American Journal of Mathematics} 63, 169--176.
+
+\bibitem[Jacobsen(2006)]{jacobsen2006}
+Jacobsen, Martin, 2006, \emph{Point Process Theory and Applications: Marked Point and Piecewise Deterministic Processes} (Birkh{\"a}user, Boston).
+
+\bibitem[Jacod and Shiryaev(2003)]{jacodShiryaev2003}
+Jacod, Jean, and Albert N. Shiryaev, 2003, \emph{Limit Theorems for Stochastic Processes} (Springer).
+
+\bibitem[Ju and Miao(2012)]{juMiao2012}
+Ju, Nengjiu, and Jianjun Miao, 2012, Ambiguity, learning, and asset returns, \emph{Econometrica} 80, 559--591.
+
+\bibitem[Judd(1985)]{judd1985}
+Judd, Kenneth L., 1985, The law of large numbers with a continuum of IID random variables, \emph{Journal of Economic Theory} 35, 19--25.
+
+\bibitem[Kadane et~al.(1996)Kadane, Schervish, and Seidenfeld]{kadaneSchervishSeidenfeld1996}
+Kadane, Joseph B., Mark J. Schervish, and Teddy Seidenfeld, 1996, Reasoning to a foregone conclusion, \emph{Journal of the American Statistical Association} 91, 1228--1235.
+
+\bibitem[Kalai and Lehrer(1993)]{kalaiLehrer1993}
+Kalai, Ehud, and Ehud Lehrer, 1993, Rational learning leads to Nash equilibrium, \emph{Econometrica} 61, 1019--1045.
+
+\bibitem[Karatzas et~al.(1990)Karatzas, Lehoczky, and Shreve]{karatzasLehoczkyShreve1990}
+Karatzas, Ioannis, John P. Lehoczky, and Steven E. Shreve, 1990, Existence and uniqueness of multi-Agent equilibrium in a stochastic, dynamic consumption/Investment model, \emph{Mathematics of Operations Research} 15, 80--128.
+
+\bibitem[Kasa(2004)]{kasa2004}
+Kasa, Kenneth, 2004, Learning, large deviations, and recurrent currency crises, \emph{International Economic Review} 45, 141--173.
+
+\bibitem[Kleijn and van der Vaart(2012)]{kleijnVandervaart2012}
+Kleijn, Bas J. K., and Aad W. van der Vaart, 2012, The Bernstein--von Mises theorem under misspecification, \emph{Electronic Journal of Statistics} 6, 354--381.
+
+\bibitem[Klibanoff et~al.(2005)Klibanoff, Marinacci, and Mukerji]{klibanoffMarinacciMukerji2005}
+Klibanoff, Peter, Massimo Marinacci, and Sujoy Mukerji, 2005, A smooth model of decision making under ambiguity, \emph{Econometrica} 73, 1849--1892.
+
+\bibitem[Kuchler and Lauritzen(1989)]{kuchlerLauritzen1989}
+K{\"u}chler, Uwe, and Steffen L. Lauritzen, 1989, Exponential families, extreme point models and minimal space-Time invariant functions for stochastic processes with stationary and independent increments, \emph{Scandinavian Journal of Statistics} 16, 237--261.
+
+\bibitem[Kuchler and Srensen(1989)]{kuchlerSorensen1989}
+K{\"u}chler, Uwe, and Michael S{\o}rensen, 1989, Exponential families of stochastic processes: A unifying semimartingale approach, \emph{International Statistical Review} 57, 123--144.
+
+\bibitem[Kuchler and Srensen(1998)]{kuchlerSorensen1998}
+K{\"u}chler, Uwe, and Michael S{\o}rensen, 1998, On exponential families of Markov processes, \emph{Journal of Statistical Planning and Inference} 66, 3--19.
+
+\bibitem[Kuehn et~al.(2021)Kuehn, Neamtu, and Sonner]{kuehnNeamtuSonner2021}
+Kuehn, Christian, Alexandra Neam\c{t}u, and Stefanie Sonner, 2021, Random attractors via pathwise mild solutions for stochastic parabolic evolution equations, \emph{Journal of Evolution Equations} 21, 2631--2663.
+
+\bibitem[Last and Penrose(2017)]{lastPenrose2017}
+Last, G{\"u}nter, and Mathew Penrose, 2017, \emph{Lectures on the Poisson Process} (Cambridge University Press, Cambridge).
+
+\bibitem[Liu and Caraballo(2024)]{liuCaraballo2024}
+Liu, Ruonan, and Tom\'as Caraballo, 2024, Random dynamics for a stochastic nonlocal reaction-diffusion equation with an energy functional, \emph{AIMS Mathematics} 9, 8020--8042.
+
+\bibitem[Mancini(2009)]{mancini2009}
+Mancini, Cecilia, 2009, Non-parametric threshold estimation for models with stochastic diffusion coefficient and jumps, \emph{Scandinavian Journal of Statistics} 36, 270--296.
+
+\bibitem[Marin-Rubio and Real(2009)]{marinRubioReal2009}
+Mar\'in-Rubio, Pedro, and Jos\'e Real, 2009, On the relation between two different concepts of pullback attractors for non-autonomous dynamical systems, \emph{Nonlinear Analysis: Theory, Methods \& Applications} 71, 3956--3963.
+
+\bibitem[Meyn and Tweedie(2009)]{meynTweedie2009}
+Meyn, Sean, and Richard L. Tweedie, 2009, \emph{Markov Chains and Stochastic Stability} (Cambridge University Press).
+
+\bibitem[Robbins(1970)]{robbins1970}
+Robbins, Herbert, 1970, Statistical methods related to the law of the iterated logarithm, \emph{Annals of Mathematical Statistics} 41, 1397--1409.
+
+\bibitem[Robbins and Siegmund(1970)]{robbinsSiegmund1970}
+Robbins, Herbert, and David Siegmund, 1970, Boundary crossing probabilities for the Wiener process and sample sums, \emph{Annals of Mathematical Statistics} 41, 1410--1429.
+
+\bibitem[Rogers and Pitman(1981)]{rogersPitman1981}
+Rogers, L. C. G., and J. W. Pitman, 1981, Markov functions, \emph{Annals of Probability} 9, 573--582.
+
+\bibitem[Sandroni(2000)]{sandroni2000}
+Sandroni, Alvaro, 2000, Do markets favor agents able to make accurate predictions?, \emph{Econometrica} 68, 1303--1341.
+
+\bibitem[Shang(2018)]{shang2018}
+Shang, Shijie, 2018, Random dynamics of two-dimensional stochastic second grade fluids, arXiv:1703.08821.
+
+\bibitem[Sun(2006)]{sun2006}
+Sun, Yeneng, 2006, The exact law of large numbers via Fubini extension and characterization of insurable risks, \emph{Journal of Economic Theory} 126, 31--69.
+
+\bibitem[van der Vaart(1998)]{vandervaart1998}
+van der Vaart, Aad W., 1998, \emph{Asymptotic Statistics} (Cambridge University Press, Cambridge).
+
+\bibitem[Wald(1949)]{wald1949}
+Wald, Abraham, 1949, Note on the consistency of the maximum likelihood estimate, \emph{The Annals of Mathematical Statistics} 20, 595--601.
+
+\bibitem[Weinstein(2017)]{weinstein2017}
+Weinstein, Jonathan, 2017, Bayesian inference tempered by classical hypothesis testing, Working paper, Washington University in St.\ Louis.
+
+\bibitem[White(1982)]{white1982}
+White, Halbert, 1982, Maximum likelihood estimation of misspecified models, \emph{Econometrica} 50, 1--25.
+
+\bibitem[Yaari(1965)]{yaari1965}
+Yaari, Menahem E., 1965, Uncertain lifetime, life insurance, and the theory of the consumer, \emph{Review of Economic Studies} 32, 137--150.
+
+\bibitem[Yan(2008)]{yan2008}
+Yan, Hongjun, 2008, Natural selection in financial markets: does it work?, \emph{Management Science} 54, 1935--1950.
+
+\bibitem[Yang et~al.(2023)Yang, Lin, and Zeng]{yangLinZeng2023}
+Yang, Qigui, Xiaofang Lin, and Caibin Zeng, 2023, Random attractors for rough stochastic partial differential equations, \emph{Journal of Differential Equations} 371, 50--82.
+
+\bibitem[Zhao(2022)]{zhao2022}
+Zhao, Chen, 2022, Pseudo-Bayesian updating, \emph{Theoretical Economics} 17, 253--289.
+
+\end{thebibliography}

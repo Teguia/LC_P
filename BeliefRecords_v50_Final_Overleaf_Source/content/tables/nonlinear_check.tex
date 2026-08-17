@@ -1,0 +1,15 @@
+\begin{table}[t]\centering
+\caption{A nonlinear current-state learner. Gradient-boosted trees replace the ridge basis in the model-internal horse race, same design and folds; ``increment'' is the out-of-sample $R^{2}$ gain from adding the record features to the current-state base. A fitted flexible learner is a robustness check on functional form, not a bound over all $Y_t$-measurable predictors: it narrows, without eliminating, the omitted-nonlinearity channel.}
+\label{tab:boostcheck}
+\begin{tabular}{lcc|cc}
+\toprule
+Target & \multicolumn{2}{c|}{Ridge (paper)} & \multicolumn{2}{c}{Gradient boosting}\\
+ & increment & base $R^2$ & increment & base $R^2$\\
+\midrule
+12y level & 0.001 & 0.960 & 0.005 & 0.979\\
+$1{\to}3$ slope & 0.160 & 0.094 & 0.269 & 0.104\\
+$3{\to}5$ slope & 0.149 & 0.152 & 0.294 & 0.310\\
+$3{\to}12$ slope & 0.069 & 0.385 & 0.119 & 0.717\\
+\bottomrule
+\end{tabular}
+\end{table}

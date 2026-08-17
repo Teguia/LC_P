@@ -1,0 +1,32 @@
+% jf.sty --- reconstruction of the Journal of Finance style hooks this
+% manuscript relies on. Rebuilt (container reset) to the feature list the
+% preamble documents: REFERENCES heading, jf theorem style (small-caps
+% head, colon, italic body), appendix lettering with per-appendix
+% equation numbering (dot-less: A1, A2, ..., B1, ...), natbib round-paren
+% author-year punctuation. NOT the official JF file; faithful in every
+% feature the documents use.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{jf}[2026/07/27 reconstructed JF-style hooks]
+\ifdefined\bibpunct\bibpunct{(}{)}{;}{a}{}{,}\fi
+\renewcommand{\refname}{REFERENCES}
+\ifdefined\bibsection\renewcommand{\bibsection}{\section*{\refname}}\fi
+% jf theorem style: small-caps head with colon, italic body
+\ifdefined\newtheoremstyle
+\newtheoremstyle{jf}%
+  {\topsep}{\topsep}%
+  {\itshape}{}%
+  {\scshape}{:}%
+  {.5em}{}%
+\fi
+% appendix hook: letter the sections (standard) and number equations
+% per appendix section, dot-less (A1, A2, ...), resetting at each section.
+\let\jf@oldappendix\appendix
+\renewcommand{\appendix}{%
+  \jf@oldappendix
+  \setcounter{equation}{0}%
+  \renewcommand{\theequation}{\thesection\arabic{equation}}%
+  \jf@eqresetpersection}
+\newcommand{\jf@eqresetpersection}{%
+  \let\jf@oldsection\section
+  \renewcommand{\section}{\setcounter{equation}{0}\jf@oldsection}}
+\endinput

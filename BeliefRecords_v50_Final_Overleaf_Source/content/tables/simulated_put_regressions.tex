@@ -1,0 +1,21 @@
+\begin{table}[t]\centering\small
+\caption{Simulated per-maturity put regressions in the exact log-utility tier. Ninety-six naturally generated states of a binary log-utility stress economy (the witness menu, a wide tolerance grid, Definition~1's prior-mode start; sixteen histories sampled at years $10$--$60$), each contract priced by $200$ Monte Carlo paths on a Monte Carlo stream independent across states, so no pricing draws are shared between observations. Each row regresses the normalized price (basis points) on the spot fearful share, its square, calendar time, and the public disaster count---the last two determine the public posterior in the intensity channel, so the controls include every coordinate of the complete reduced state $Y_t=(S_t,\rho_t)$---identifying its coordinates, not absorbing every $Y_t$-measurable conditional mean, so proxy loadings can partly reflect functional form (the Section~5.4 caveat)---plus one record proxy. Inference respects the nested design: $t$-statistics (parentheses) are cluster-robust by simulated history (CR1, sixteen clusters), and $p$ (brackets) is the null-imposed Rademacher wild-cluster-bootstrap p-value (999 draws), the few-cluster-robust benchmark; $\rho$ is the partial correlation of the proxy with the price given the full control set, from the same regression. Read descriptively: with sixteen clusters the design is low-powered, and once the reduced-state coordinates are controlled no current-put record loading is significant---qualitatively consistent with, though not an exact implication of, the exact tier's short-block result, which excludes record dependence only from the leading $O(\tau)$ coefficient as $\tau\downarrow0$ and permits $O(\tau^{2})$ effects at these finite maturities---while the three-to-twelve forward slope carries the one marginal loading, deadline-proximity mass with the deadline-flow sign (wild-cluster $p=0.06$); the constructed witness of Table~\ref{tab:tradedwitness}, not this ensemble, carries the sharp separation.}
+\label{tab:simputreg}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{lcccccccc}
+\toprule
+& \multicolumn{4}{c}{Mean record age (bp/yr)} & \multicolumn{4}{c}{Deadline-proximity mass (bp)}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Contract & loading & $t$ & $p$ & $\rho$ & loading & $t$ & $p$ & $\rho$\\
+\midrule
+Put, 1y, $k{=}0.9$ & $0.246$ & $(1.58)$ & $[0.40]$ & $+0.31$ & $-9.14$ & $(-1.30)$ & $[0.31]$ & $-0.16$\\
+Put, 1y, $k{=}0.8$ & $0.179$ & $(2.12)$ & $[0.17]$ & $+0.35$ & $-4.26$ & $(-0.92)$ & $[0.43]$ & $-0.12$\\
+Put, 3y, $k{=}0.9$ & $0.270$ & $(1.06)$ & $[0.40]$ & $+0.17$ & $1.14$ & $(0.09)$ & $[0.94]$ & $+0.01$\\
+Put, 3y, $k{=}0.8$ & $0.264$ & $(1.57)$ & $[0.20]$ & $+0.24$ & $-0.54$ & $(-0.05)$ & $[0.97]$ & $-0.01$\\
+Put, 5y, $k{=}0.9$ & $0.076$ & $(0.37)$ & $[0.75]$ & $+0.05$ & $11.45$ & $(1.22)$ & $[0.31]$ & $+0.10$\\
+Put, 5y, $k{=}0.8$ & $0.131$ & $(0.73)$ & $[0.54]$ & $+0.10$ & $11.35$ & $(1.58)$ & $[0.13]$ & $+0.12$\\
+Forward 3$\to$5, $k{=}0.9$ & $-0.050$ & $(-0.23)$ & $[0.86]$ & $-0.05$ & $-2.63$ & $(-0.27)$ & $[0.83]$ & $-0.04$\\
+Forward 3$\to$12, $k{=}0.9$ & $-0.285$ & $(-0.79)$ & $[0.48]$ & $-0.11$ & $-45.98$ & $(-1.94)$ & $[0.06]$ & $-0.26$\\
+\bottomrule
+\end{tabular}}
+\end{table}
